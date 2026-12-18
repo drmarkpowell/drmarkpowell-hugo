@@ -12,6 +12,7 @@
   <meta name="description" content="{{ .Description }}">
   <meta name="theme-color" content="#06121E">
   <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="preload" href="/fonts/owl/owl-cinzel.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
   <script type="module" src="{{ $js.RelPermalink }}"></script>
 </head>
@@ -38,6 +39,17 @@
     </nav>
     <p>OWL is an independent app, not affiliated with or endorsed by any entertainment franchise.</p>
     <p>Made by Mark Powell</p>
+    <details class="credits" id="credits">
+      <summary>Fonts and credits</summary>
+      <ul>
+        <li>Celestial font, copyright Dmitriy Sychiov 2022, SIL Open Font License 1.1.</li>
+        <li>Cinzel font, copyright 2020 The Cinzel Project Authors, SIL Open Font License 1.1.</li>
+        <li>Helix font, copyright (c) 2020 Steven Lewis, SIL Open Font License 1.1.</li>
+        <li>Aurebesh and Droid fonts: CC0 public domain (AurekFonts, Vamplify).</li>
+        <li>Ancestral, Cosmic and Relic fonts: copyright 2026 Mark Powell.</li>
+      </ul>
+      <p>The SIL Open Font License 1.1 is at <a href="https://openfontlicense.org" rel="noopener">openfontlicense.org</a>.</p>
+    </details>
   </footer>
 </body>
 </html>
