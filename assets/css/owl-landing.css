@@ -179,3 +179,6 @@ html.js .sign__english { display: none; }
 
 .clip img[hidden] { display: none; }
 .writer__input { text-transform: uppercase; }
+
+.phones { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; justify-items: center; }
+.phones .phone { width: min(15rem, 100%, calc(70svh * 9 / 19.5)); }
