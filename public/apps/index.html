@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto" data-theme="auto">
+<html lang="en" dir="auto">
 
 <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,7 +10,7 @@
 <meta name="description" content="Apps - Mark Powell">
 <meta name="author" content="">
 <link rel="canonical" href="http://localhost:1313/apps/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.abdfda02371de5ef48eae51576aa80431ce17d19632a9ebe0317b321f67e4c42.css" integrity="sha256-q9/aAjcd5e9I6uUVdqqAQxzhfRljKp6&#43;AxezIfZ&#43;TEI=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.fc2656fd60c22d893f42039b52167c0edaa73165c5584c5fe0fdcaa96274e18f.css" integrity="sha256-/CZW/WDCLYk/QgObUhZ8DtqnMWXFWExf4P3KqWJ04Y8=" rel="preload stylesheet" as="style">
 <link rel="icon" href="http://localhost:1313/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
@@ -18,7 +18,7 @@
 <link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/apps/index.xml" title="rss">
+<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/apps/index.xml">
 <link rel="alternate" hreflang="en" href="http://localhost:1313/apps/">
 <noscript>
     <style>
@@ -37,49 +37,52 @@
                 --secondary: rgb(155, 156, 157);
                 --tertiary: rgb(65, 66, 68);
                 --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
+                --hljs-bg: rgb(46, 46, 51);
                 --code-bg: rgb(55, 56, 62);
                 --border: rgb(51, 51, 51);
-                color-scheme: dark;
             }
 
             .list {
                 background: var(--theme);
             }
 
-            .toc {
-                background: var(--entry);
+            .list:not(.dark)::-webkit-scrollbar-track {
+                background: 0 0;
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-thumb {
+                border-color: var(--theme);
             }
         }
 
     </style>
 </noscript>
+</head>
+
+<body class="list" id="top">
 <script>
     if (localStorage.getItem("pref-theme") === "dark") {
-        document.querySelector("html").dataset.theme = 'dark';
+        document.body.classList.add('dark');
     } else if (localStorage.getItem("pref-theme") === "light") {
-       document.querySelector("html").dataset.theme = 'light';
+        document.body.classList.remove('dark')
     } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.querySelector("html").dataset.theme = 'dark';
-    } else {
-        document.querySelector("html").dataset.theme = 'light';
+        document.body.classList.add('dark');
     }
 
 </script>
-</head>
-<body class="list" id="top">
-    <header class="header">
-    <nav class="header-nav">
+
+<header class="header">
+    <nav class="nav">
         <div class="logo">
             <a href="http://localhost:1313/" accesskey="h" title="Mark Powell (Alt + H)">Mark Powell</a>
             <div class="logo-switches">
-                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
-                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
-                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                         stroke-linejoin="round">
                         <circle cx="12" cy="12" r="5"></circle>
@@ -93,9 +96,11 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
+                <ul class="lang-switch"><li>|</li>
+                </ul>
             </div>
         </div>
-        <ul id="menu" class="menu">
+        <ul id="menu">
             <li>
                 <a href="http://localhost:1313/apps/apps/" title="Apps">
                     <span>Apps</span>
@@ -118,71 +123,62 @@
 
 <article class="post-entry"> 
   <header class="entry-header">
-    <h2 class="entry-hint-parent">
+    <h2>
     </h2>
   </header>
   <div class="entry-content">
     <p>Vid Diva TV show and movie tracking app for iPhone and iPad Vid Diva is for people who want to track the shows and movies they want to watch, are watching, or have watched – all in a single app. Just add shows and movies to Vid Diva and never miss a new episode or premiere!
 See every episode Vid Diva is an app that can not only act as a place to keep track of movies and TV shows that you want to watch, but will also alert you when new episodes are available as well. Tell Vid Diva that you’re interested in ‘Ted Lasso’ and you’ll be notified when a new episode is ready to be watched — so you’ll never miss an episode of your favorite show again.
-See it on opening weekend Movies more your bag? Vid Diva tracks those too! It’ll even give you a heads-up when movies reach cinemas so you can be the first in line for the very best seats in the house—all from the comfort of your iPhone.
 ...</p>
   </div>
-  <footer class="entry-footer">
-
-</footer>
+  <footer class="entry-footer"></footer>
   <a class="entry-link" aria-label="post link to " href="http://localhost:1313/apps/viddiva/"></a>
 </article>
 
 <article class="post-entry"> 
   <header class="entry-header">
-    <h2 class="entry-hint-parent">
+    <h2>
     </h2>
   </header>
   <div class="entry-content">
     <p>DJ Mood Find the perfect playlist for every mood DJ Mood unlocks over 250 hidden Apple Music playlists that you can only discover by asking Siri — until now. All beautifully organized by mood, activity, and vibe.
 Curated by Apple, surfaced by DJ Mood Access 250&#43; “Siri playlists” that Apple created but never made browsable — from “Feeling Happy” to “Rainy Day Vibes” to “Workout Intensity.”
-Effortless discovery No more guessing what to ask Siri or hunting through search. Just open the app, tap a mood, and let the music play.
 ...</p>
   </div>
-  <footer class="entry-footer">
-
-</footer>
+  <footer class="entry-footer"></footer>
   <a class="entry-link" aria-label="post link to " href="http://localhost:1313/apps/djmood/"></a>
 </article>
 
 <article class="post-entry"> 
   <header class="entry-header">
-    <h2 class="entry-hint-parent">OWL: Other-Worldly Languages
+    <h2>
     </h2>
   </header>
   <div class="entry-content">
-    <p></p>
+    <p>OWL Privacy Policy
+</p>
   </div>
-  <footer class="entry-footer">
-
-</footer>
-  <a class="entry-link" aria-label="post link to OWL: Other-Worldly Languages" href="http://localhost:1313/apps/owl/"></a>
+  <footer class="entry-footer"></footer>
+  <a class="entry-link" aria-label="post link to " href="http://localhost:1313/apps/owl/"></a>
 </article>
 
 <article class="post-entry"> 
   <header class="entry-header">
-    <h2 class="entry-hint-parent">
+    <h2>
     </h2>
   </header>
   <div class="entry-content">
     <p>Apps DJ Mood Find the perfect playlist for every mood DJ Mood unlocks over 250 hidden Apple Music playlists that you can only discover by asking Siri — until now. All beautifully organized by mood, activity, and vibe.
 Vid Diva TV show and movie tracker for iPhone and iPad Vid Diva is for people who want to track the shows and movies they want to watch, are watching, or have watched – all in a single app. Just add shows and movies to Vid Diva and never miss a new episode or premiere!
-</p>
+...</p>
   </div>
-  <footer class="entry-footer">
-
-</footer>
+  <footer class="entry-footer"></footer>
   <a class="entry-link" aria-label="post link to " href="http://localhost:1313/apps/apps/"></a>
 </article>
 
 <article class="post-entry"> 
   <header class="entry-header">
-    <h2 class="entry-hint-parent">
+    <h2>
     </h2>
   </header>
   <div class="entry-content">
@@ -190,9 +186,7 @@ Vid Diva TV show and movie tracker for iPhone and iPad Vid Diva is for people wh
 What is DJ Mood? DJ Mood surfaces Apple Music’s “Siri playlists” — 250&#43; mood and activity-based playlists that Apple created but never made browsable. These playlists are normally only discoverable by asking Siri things like “play something happy” or “play workout music.” DJ Mood presents them all in a beautiful, organized interface so you can browse and discover without guessing what to ask.
 ...</p>
   </div>
-  <footer class="entry-footer">
-
-</footer>
+  <footer class="entry-footer"></footer>
   <a class="entry-link" aria-label="post link to " href="http://localhost:1313/apps/djmood/presskit/"></a>
 </article>
 <footer class="page-footer">
@@ -204,61 +198,39 @@ What is DJ Mood? DJ Mood surfaces Apple Music’s “Siri playlists” — 250&#
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="http://localhost:1313/">Mark Powell</a></span> · 
-
-    
-    
+    <span>&copy; 2026 <a href="http://localhost:1313/">Mark Powell</a></span>
     <span>
         Powered by
-        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>
 </footer>
-<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
-        <polyline points="17 11 12 6 7 11"></polyline>
-        <polyline points="17 18 12 13 7 18"></polyline>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
     </svg>
 </a>
 
 <script>
-    let menu = document.getElementById('menu');
+    let menu = document.getElementById('menu')
     if (menu) {
-        
-        const scrollPosition = localStorage.getItem("menu-scroll-position");
-        if (scrollPosition) {
-            menu.scrollLeft = parseInt(scrollPosition, 10);
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
         }
-        
-        
-        let menuScrollTimeout;
-        menu.addEventListener("scroll", function () {
-            clearTimeout(menuScrollTimeout);
-            menuScrollTimeout = setTimeout(function () {
-                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-            }, 150);
-        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
-            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                target.scrollIntoView({
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                target.scrollIntoView();
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
             }
-            
-            
-            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
-                target.setAttribute("tabindex", "-1");
-            }
-            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -269,31 +241,25 @@ What is DJ Mood? DJ Mood surfaces Apple Music’s “Siri playlists” — 250&#
 
 </script>
 <script>
-    var toplink = document.getElementById("top-link");
-    var scrollTicking = false;
-    
-    window.addEventListener("scroll", function () {
-        if (scrollTicking) {
-            return;
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
         }
-        scrollTicking = true;
-        requestAnimationFrame(function () {
-            const scrollThreshold = window.innerHeight;
-            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
-            toplink.classList.toggle("hidden", !shown);
-            scrollTicking = false;
-        });
-    }, { passive: true });
+    };
 
 </script>
 <script>
     document.getElementById("theme-toggle").addEventListener("click", () => {
-        const html = document.querySelector("html");
-        if (html.dataset.theme === "dark") {
-            html.dataset.theme = 'light';
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
             localStorage.setItem("pref-theme", 'light');
         } else {
-            html.dataset.theme = 'dark';
+            document.body.classList.add('dark');
             localStorage.setItem("pref-theme", 'dark');
         }
     })

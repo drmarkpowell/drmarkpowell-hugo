@@ -4,23 +4,25 @@
     <title>Mark Powell</title>
     <link>http://localhost:1313/</link>
     <description>Recent content on Mark Powell</description>
-    <generator>Hugo</generator>
+    <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 22 Sep 2024 12:00:00 -0700</lastBuildDate>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 22 Sep 2024 12:00:00 -0700</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title></title>
       <link>http://localhost:1313/apps/viddiva/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
       <guid>http://localhost:1313/apps/viddiva/</guid>
       <description>&lt;h1 class=&#34;centered&#34;&gt;Vid Diva&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/vid-diva/id1569992959&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img alt=&#34;Vid Diva App Icon&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/icons/VidDivaAppIcon.png#center&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/vid-diva/id1569992959&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/icons/VidDivaAppIcon.png#center&#34; alt=&#34;Vid Diva App Icon&#34;  /&gt;
+&lt;/a&gt;&lt;/p&gt;
 &lt;h3 class=&#34;centered&#34;&gt; TV show and movie tracking app for iPhone and iPad &lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/vid-diva/id1569992959&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img alt=&#34;Download on the App Store&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/vid-diva/id1569992959&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center&#34; alt=&#34;Download on the App Store&#34;  /&gt;
+&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Vid Diva is for people who want to track the shows and movies they want to watch, are watching, or have watched – all in a single app. Just add shows and movies to Vid Diva and never miss a new episode or premiere!&lt;/p&gt;
 &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-			&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/f5x3QV_Hp5I?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;
-		&lt;/div&gt;
+      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/f5x3QV_Hp5I?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
 
 &lt;div class=&#34;row&#34;&gt;
 &lt;div class=&#34;column-1&#34;&gt;
@@ -32,19 +34,17 @@
 &lt;/div&gt;
 &lt;div class=&#34;column-2&#34;&gt;
 &lt;h2 id=&#34;see-every-episode&#34;&gt;See every episode&lt;/h2&gt;
-&lt;p&gt;Vid Diva is an app that can not only act as a place to keep track of movies and TV shows that you want to watch, but will also alert you when new episodes are available as well. Tell Vid Diva that you’re interested in ‘Ted Lasso’ and you’ll be notified when a new episode is ready to be watched — so you’ll never miss an episode of your favorite show again.&lt;/p&gt;
-&lt;h2 id=&#34;see-it-on-opening-weekend&#34;&gt;See it on opening weekend&lt;/h2&gt;
-&lt;p&gt;Movies more your bag? Vid Diva tracks those too! It’ll even give you a heads-up when movies reach cinemas so you can be the first in line for the very best seats in the house—all from the comfort of your iPhone.&lt;/p&gt;
-&lt;/div&gt;
-&lt;/div&gt;</description>
+&lt;p&gt;Vid Diva is an app that can not only act as a place to keep track of movies and TV shows that you want to watch, but will also alert you when new episodes are available as well. Tell Vid Diva that you’re interested in ‘Ted Lasso’ and you’ll be notified when a new episode is ready to be watched — so you’ll never miss an episode of your favorite show again.&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h1 class="centered">Vid Diva</h1>
-<p><a href="https://apps.apple.com/us/app/vid-diva/id1569992959" target="_blank" rel="noopener"><img alt="Vid Diva App Icon" decoding="async" loading="lazy" src="/images/icons/VidDivaAppIcon.png#center"></a></p>
+<p><a href="https://apps.apple.com/us/app/vid-diva/id1569992959" target="_blank" rel="noopener"><img loading="lazy" src="/images/icons/VidDivaAppIcon.png#center" alt="Vid Diva App Icon"  />
+</a></p>
 <h3 class="centered"> TV show and movie tracking app for iPhone and iPad </h3>
-<p><a href="https://apps.apple.com/us/app/vid-diva/id1569992959" target="_blank" rel="noopener"><img alt="Download on the App Store" decoding="async" loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center"></a></p>
+<p><a href="https://apps.apple.com/us/app/vid-diva/id1569992959" target="_blank" rel="noopener"><img loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center" alt="Download on the App Store"  />
+</a></p>
 <p>Vid Diva is for people who want to track the shows and movies they want to watch, are watching, or have watched – all in a single app. Just add shows and movies to Vid Diva and never miss a new episode or premiere!</p>
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/f5x3QV_Hp5I?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
-		</div>
+      <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/f5x3QV_Hp5I?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+    </div>
 
 <div class="row">
 <div class="column-1">
@@ -80,20 +80,24 @@
          alt="Vid Diva Watch List on iPad"/> 
 </figure>
 
-<p><a href="https://apps.apple.com/us/app/vid-diva/id1569992959" target="_blank" rel="noopener"><img alt="Download on the App Store" decoding="async" loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center"></a></p>
+<p><a href="https://apps.apple.com/us/app/vid-diva/id1569992959" target="_blank" rel="noopener"><img loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center" alt="Download on the App Store"  />
+</a></p>
 <p><a href="/apps/viddiva/privacy">Privacy Policy</a></p>
 <p><a href="/apps/viddiva/presskit">Press Kit</a></p>
 ]]></content:encoded>
     </item>
+    
     <item>
       <title></title>
       <link>http://localhost:1313/apps/djmood/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
       <guid>http://localhost:1313/apps/djmood/</guid>
       <description>&lt;h1 class=&#34;centered&#34;&gt;DJ Mood&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/djmood/id6746470429&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/icons/DJMoodAppIcon.png&#34; alt=&#34;DJ Mood App Icon&#34; width=&#34;128&#34; style=&#34;display: block; margin: 0 auto;&#34;&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;h3 class=&#34;centered&#34;&gt;Find the perfect playlist for every mood&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/djmood/id6746470429&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img alt=&#34;Download on the App Store&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/djmood/id6746470429&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center&#34; alt=&#34;Download on the App Store&#34;  /&gt;
+&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;DJ Mood unlocks over 250 hidden Apple Music playlists that you can only discover by asking Siri — until now. All beautifully organized by mood, activity, and vibe.&lt;/p&gt;
 &lt;div class=&#34;row&#34;&gt;
 &lt;div class=&#34;column-1&#34;&gt;
@@ -105,15 +109,12 @@
 &lt;/div&gt;
 &lt;div class=&#34;column-2&#34;&gt;
 &lt;h2 id=&#34;curated-by-apple-surfaced-by-dj-mood&#34;&gt;Curated by Apple, surfaced by DJ Mood&lt;/h2&gt;
-&lt;p&gt;Access 250+ &amp;ldquo;Siri playlists&amp;rdquo; that Apple created but never made browsable — from &amp;ldquo;Feeling Happy&amp;rdquo; to &amp;ldquo;Rainy Day Vibes&amp;rdquo; to &amp;ldquo;Workout Intensity.&amp;rdquo;&lt;/p&gt;
-&lt;h2 id=&#34;effortless-discovery&#34;&gt;Effortless discovery&lt;/h2&gt;
-&lt;p&gt;No more guessing what to ask Siri or hunting through search. Just open the app, tap a mood, and let the music play.&lt;/p&gt;
-&lt;/div&gt;
-&lt;/div&gt;</description>
+&lt;p&gt;Access 250+ &amp;ldquo;Siri playlists&amp;rdquo; that Apple created but never made browsable — from &amp;ldquo;Feeling Happy&amp;rdquo; to &amp;ldquo;Rainy Day Vibes&amp;rdquo; to &amp;ldquo;Workout Intensity.&amp;rdquo;&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h1 class="centered">DJ Mood</h1>
 <p><a href="https://apps.apple.com/us/app/djmood/id6746470429"><img src="/images/icons/DJMoodAppIcon.png" alt="DJ Mood App Icon" width="128" style="display: block; margin: 0 auto;"></a></p>
 <h3 class="centered">Find the perfect playlist for every mood</h3>
-<p><a href="https://apps.apple.com/us/app/djmood/id6746470429" target="_blank" rel="noopener"><img alt="Download on the App Store" decoding="async" loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center"></a></p>
+<p><a href="https://apps.apple.com/us/app/djmood/id6746470429" target="_blank" rel="noopener"><img loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center" alt="Download on the App Store"  />
+</a></p>
 <p>DJ Mood unlocks over 250 hidden Apple Music playlists that you can only discover by asking Siri — until now. All beautifully organized by mood, activity, and vibe.</p>
 <div class="row">
 <div class="column-1">
@@ -135,20 +136,12 @@
          alt="DJ Mood iPad Happy Mood"/> 
 </figure>
 
-<h2 id="whats-new-in-version-101">What&rsquo;s New in Version 1.0.1</h2>
-<ul>
-<li><strong>Favorites</strong> — save any playlist to a personal collection, available across all your devices</li>
-<li><strong>Recently Played</strong> — see your listening history at a glance, synced via iCloud</li>
-<li><strong>Sort your way</strong> — sort playlists alphabetically or by last played date</li>
-<li><strong>macOS Menu Bar</strong> — control playback from the menu bar without switching apps</li>
-<li><strong>Siri shuffle</strong> — &ldquo;Hey Siri, shuffle [playlist] in DJ Mood&rdquo; now works hands-free</li>
-</ul>
 <h2 id="beautiful-on-every-device">Beautiful on every device</h2>
-<p>Enjoy a delightful, swipe-friendly interface on iPhone, a powerful sidebar on iPad and Mac, a gorgeous full-screen experience on Apple TV, and quick playback controls from the macOS menu bar.</p>
+<p>Enjoy a delightful, swipe-friendly interface on iPhone, a powerful sidebar on iPad and Mac, and a gorgeous full-screen experience on Apple TV.</p>
 <h2 id="fully-accessible">Fully accessible</h2>
 <p>Comprehensive VoiceOver support ensures everyone can navigate by mood and discover great music.</p>
 <h2 id="privacy-first-tip-supported">Privacy-first, tip-supported</h2>
-<p>DJ Mood doesn&rsquo;t collect personal information or track you. Your listening habits are yours alone. If you love the app, support development with an optional one-time tip.</p>
+<p>DJ Mood collects zero data. Your listening habits are yours alone. If you love the app, support development with an optional one-time tip.</p>
 <h3 id="whether-youre">Whether you&rsquo;re:</h3>
 <ul>
 <li>Feeling happy or need to let off steam</li>
@@ -159,22 +152,145 @@
 </ul>
 <p>…DJ Mood makes it effortless to discover Apple Music&rsquo;s best-kept secret.</p>
 <h3 id="dj-mood-is-your-personal-dj--always-ready-to-match-your-moment">DJ Mood is your personal DJ — always ready to match your moment.</h3>
-<p><a href="https://apps.apple.com/us/app/djmood/id6746470429" target="_blank" rel="noopener"><img alt="Download on the App Store" decoding="async" loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center"></a></p>
+<p><a href="https://apps.apple.com/us/app/djmood/id6746470429" target="_blank" rel="noopener"><img loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center" alt="Download on the App Store"  />
+</a></p>
 <p><a href="/apps/djmood/privacy">Privacy Policy</a></p>
 <p><a href="/apps/djmood/presskit">Press Kit</a></p>
 ]]></content:encoded>
     </item>
+    
     <item>
-      <title>OWL: Other-Worldly Languages</title>
+      <title></title>
       <link>http://localhost:1313/apps/owl/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
       <guid>http://localhost:1313/apps/owl/</guid>
-      <description>Point your phone at a sign in a made-up alphabet and watch it turn into English. Everything is read on your device.</description>
+      <description>&lt;h1 class=&#34;centered&#34;&gt;OWL&lt;/h1&gt;
+&lt;!--
+[![OWL App Icon](/images/icons/OWLAppIcon.png#center)](https://apps.apple.com/us/app/owl/APPID)
+
+&lt;h3 class=&#34;centered&#34;&gt; Real-time fictional alphabet detection and translation &lt;/h3&gt;
+
+[![Download on the App Store](/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center)](https://apps.apple.com/us/app/owl/APPID)
+
+OWL (Other Worldly Languages) uses advanced machine learning to automatically detect and translate Aurebesh characters in real-time. This isn&#39;t a keyboard. This isn&#39;t flashcards. This is real character detection using computer vision. Point your camera at mysterious glyphs and watch translations appear instantly at 50 FPS.
+
+&lt;div class=&#34;row&#34;&gt;
+&lt;div class=&#34;column-1&#34;&gt;
+&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/screens/owl-video.png&#34;
+         alt=&#34;OWL Real-time Detection on iPhone&#34; width=&#34;256&#34;/&gt; 
+&lt;/figure&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;column-2&#34;&gt;
+
+## Automatic detection, not learning tools
+
+Unlike other apps that teach you Aurebesh or provide keyboards, OWL uses AI to detect existing text automatically. Already know Aurebesh? Now find it anywhere - in books, screens, posters, or the real world.
+
+## Privacy-first computer vision
+
+All image processing happens on your device using CoreML. Your photos never leave your phone. No cloud uploads. No tracking. No data collection. Built with NASA-quality engineering standards.
+
+&lt;/div&gt;
+&lt;/div&gt;
+
+## Free to try, premium for power users
+
+OWL is free to use with 10 photo translations per day and 30-second video sessions. OWL Premium unlocks unlimited translations, unlimited video length, export capabilities, and future alphabets as an annual subscription or monthly plan.
+
+## Your privacy matters
+
+Other translation apps upload your photos to the cloud. OWL processes everything on-device. We don&#39;t collect your data, track your usage, or sell your information. What you scan stays on your device.
+
+### Download OWL today and enjoy:
+
+- Real-time camera detection at 50 FPS using advanced ML
+- Automatic character recognition for Aurebesh alphabet
+- Photo analysis from your library
+- Smooth zoom and pan for detailed inspection
+- Confidence scores for each detection
+- All processing on-device (privacy-first)
+- Export translated images and text (Premium)
+- More fictional alphabets coming soon
+
+&lt;figure class=&#34;align-center &#34;&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/screens/owl-photo.png#center&#34;
+         alt=&#34;OWL Photo Detection on iPad&#34;/&gt; 
+&lt;/figure&gt;
+
+
+[![Download on the App Store](/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center)](https://apps.apple.com/us/app/owl/APPID)
+--&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/apps/owl/privacy&#34;&gt;Privacy Policy&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h1 class="centered">OWL</h1>
+<!--
+[![OWL App Icon](/images/icons/OWLAppIcon.png#center)](https://apps.apple.com/us/app/owl/APPID)
+
+<h3 class="centered"> Real-time fictional alphabet detection and translation </h3>
+
+[![Download on the App Store](/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center)](https://apps.apple.com/us/app/owl/APPID)
+
+OWL (Other Worldly Languages) uses advanced machine learning to automatically detect and translate Aurebesh characters in real-time. This isn't a keyboard. This isn't flashcards. This is real character detection using computer vision. Point your camera at mysterious glyphs and watch translations appear instantly at 50 FPS.
+
+<div class="row">
+<div class="column-1">
+<figure>
+    <img loading="lazy" src="/images/screens/owl-video.png"
+         alt="OWL Real-time Detection on iPhone" width="256"/> 
+</figure>
+
+</div>
+<div class="column-2">
+
+## Automatic detection, not learning tools
+
+Unlike other apps that teach you Aurebesh or provide keyboards, OWL uses AI to detect existing text automatically. Already know Aurebesh? Now find it anywhere - in books, screens, posters, or the real world.
+
+## Privacy-first computer vision
+
+All image processing happens on your device using CoreML. Your photos never leave your phone. No cloud uploads. No tracking. No data collection. Built with NASA-quality engineering standards.
+
+</div>
+</div>
+
+## Free to try, premium for power users
+
+OWL is free to use with 10 photo translations per day and 30-second video sessions. OWL Premium unlocks unlimited translations, unlimited video length, export capabilities, and future alphabets as an annual subscription or monthly plan.
+
+## Your privacy matters
+
+Other translation apps upload your photos to the cloud. OWL processes everything on-device. We don't collect your data, track your usage, or sell your information. What you scan stays on your device.
+
+### Download OWL today and enjoy:
+
+- Real-time camera detection at 50 FPS using advanced ML
+- Automatic character recognition for Aurebesh alphabet
+- Photo analysis from your library
+- Smooth zoom and pan for detailed inspection
+- Confidence scores for each detection
+- All processing on-device (privacy-first)
+- Export translated images and text (Premium)
+- More fictional alphabets coming soon
+
+<figure class="align-center ">
+    <img loading="lazy" src="/images/screens/owl-photo.png#center"
+         alt="OWL Photo Detection on iPad"/> 
+</figure>
+
+
+[![Download on the App Store](/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center)](https://apps.apple.com/us/app/owl/APPID)
+-->
+<p><a href="/apps/owl/privacy">Privacy Policy</a></p>
+]]></content:encoded>
     </item>
+    
     <item>
       <title>Tabs with NavigationStacks: Deeper Programmatic Navigation</title>
       <link>http://localhost:1313/posts/tabs-with-navigation/</link>
       <pubDate>Sun, 22 Sep 2024 12:00:00 -0700</pubDate>
+      
       <guid>http://localhost:1313/posts/tabs-with-navigation/</guid>
       <description>&lt;p&gt;There are some great developer posts about programmatic navigation using &lt;code&gt;NavigationStack&lt;/code&gt; with &lt;code&gt;NavigationPath&lt;/code&gt; such as &lt;a href=&#34;https://buresdv.substack.com/p/programmatic-navigation-in-swiftui?r=2vioyx&amp;amp;triedRedirect=true&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;this one&lt;/a&gt; I recently read by David Bureš. This is great for apps that need navigation depth but not breadth. By breadth, I mean apps whose scope contains categories of screens that require a &lt;code&gt;TabView&lt;/code&gt;. If your app can benefit from the breadth of using tabs in addition to navigation stacks that give you the depth, you can still achieve programmatic navigation as well.&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>There are some great developer posts about programmatic navigation using <code>NavigationStack</code> with <code>NavigationPath</code> such as <a href="https://buresdv.substack.com/p/programmatic-navigation-in-swiftui?r=2vioyx&amp;triedRedirect=true" target="_blank" rel="noopener">this one</a> I recently read by David Bureš. This is great for apps that need navigation depth but not breadth. By breadth, I mean apps whose scope contains categories of screens that require a <code>TabView</code>. If your app can benefit from the breadth of using tabs in addition to navigation stacks that give you the depth, you can still achieve programmatic navigation as well.</p>
@@ -182,7 +298,7 @@
 <h3 id="catching-all-the-tabs-and-nav-stacks">Catching all the tabs and nav stacks</h3>
 <p>For this post, I created an example app with two tabbed views. The first tab displays a Grid view of Pokémon (or a Pokédex if you like). The Grid supports a <code>NavigationStack</code> that displays a detail view if you tap on a grid cell view. The second tab displays a Grid view of Berries (or an inventory if you prefer). Tapping on a grid cell view here pushes a berry detail view onto the second tabbed view&rsquo;s <code>NavigationStack</code>.</p>
 <p>Let&rsquo;s start by looking at the main screen that creates a <code>TabView</code>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>@Environment(AppModel.<span style="color:#66d9ef">self</span>) <span style="color:#66d9ef">var</span> appModel
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>@Environment(AppModel.<span style="color:#66d9ef">self</span>) <span style="color:#66d9ef">var</span> appModel
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> body: some View {
 </span></span><span style="display:flex;"><span>    @Bindable <span style="color:#66d9ef">var</span> appModel = appModel
@@ -208,7 +324,7 @@
 </span></span></code></pre></div><p>This <code>TabView</code> uses the newest SwiftUI API for iOS 18. If you&rsquo;re using the iOS 17 API or earlier, you need to use <code>.tag</code> instead of the <code>value</code> to <a href="https://www.hackingwithswift.com/quick-start/swiftui/how-to-embed-views-in-a-tab-bar-using-tabview" target="_blank" rel="noopener">support tab selection</a> (Thanks, Paul!). I also threw in the iPadOS 18 <code>.sidebarAdaptable</code> tab view style, which Stewart Lynch made a <a href="https://youtu.be/hIoxphFMjYw?si=AQfciJa4qmleCVoq" target="_blank" rel="noopener">great tutorial</a> about, as well as tab customization and reordering (omitted here for brevity).</p>
 <p>The <code>AppModel</code> is our application state model class (ViewModel in the MVVM sense if you like) that will contain our selected tab and navigation paths for each tab: The <code>TabView</code> above binds the <code>selectedTab</code> to this var in <code>AppModel</code>. Let&rsquo;s look at that next.</p>
 <h3 id="the-appmodel-class">The AppModel Class</h3>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>@Observable
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>@Observable
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">AppModel</span> {
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">var</span> selectedTabName = TabName.pokedex
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">var</span> pokedexTab = TabModel(name: .pokedex)
@@ -241,7 +357,7 @@
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>Using an enumeration to define the tabs the app supports is generally a good idea and useful for programmatic navigation. <code>TabModel</code> is a custom <code>@Observable</code> class for capturing each tab instance&rsquo;s unique name along with its <code>NavigationPath</code> so that we can drive that programmatically as well.</p>
 <p>Here&rsquo;s a simplified look at the Pokédex view (the first of the tabbed views):</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span><span style="color:#66d9ef">struct</span> <span style="color:#a6e22e">PokedexScreen</span>: View {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span><span style="color:#66d9ef">struct</span> <span style="color:#a6e22e">PokedexScreen</span>: View {
 </span></span><span style="display:flex;"><span>    @Environment(AppModel.<span style="color:#66d9ef">self</span>) <span style="color:#66d9ef">var</span> appModel
 </span></span><span style="display:flex;"><span> 
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">var</span> body: some View {
@@ -266,7 +382,7 @@
 </span></span></code></pre></div><p>In this view, the <code>NavigationPath</code> is bound to the path for its corresponding <code>TabModel</code> in the <code>AppModel</code>. When the user taps a grid cell view, the ID of the Pokémon is pushed onto the path and the app navigates to a newly created <code>PokemonScreen</code> (view). The <code>BerriesScreen</code> works similarly, navigating to a new <code>BerryScreen</code> when a Berry grid cell view is tapped.</p>
 <h3 id="flexible-navigation">Flexible Navigation</h3>
 <p>To show the flexibility of how this programmatic navigation can be used to jump into any content in the app, let&rsquo;s implement deep linking:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>@main
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>@main
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">struct</span> <span style="color:#a6e22e">PocketMonsterIndexApp</span>: App {
 </span></span><span style="display:flex;"><span>    @State <span style="color:#66d9ef">private</span> <span style="color:#66d9ef">var</span> appModel = AppModel()
 </span></span><span style="display:flex;"><span>
@@ -292,16 +408,17 @@
 <p>If you want to see the <a href="https://github.com/drmarkpowell/PocketMonsterIndex" target="_blank" rel="noopener">whole Xcode project</a>, browse the code or give it a try (iOS 18 or macOS 15 required to run).</p>
 ]]></content:encoded>
     </item>
+    
     <item>
       <title>Fill In The Blank</title>
       <link>http://localhost:1313/posts/fill-in-the-blank/</link>
       <pubDate>Sun, 09 Jul 2023 17:00:00 -0700</pubDate>
+      
       <guid>http://localhost:1313/posts/fill-in-the-blank/</guid>
       <description>&lt;p&gt;Here&amp;rsquo;s another great puzzle to code a solution for.&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://www.npr.org/2023/07/09/1186650754/sunday-puzzle-fill-in-the-blank&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;This week&amp;rsquo;s puzzle from NPR&lt;/a&gt;:&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;This week&amp;rsquo;s challenge comes from listener Peter Gwinn, who writes for &amp;ldquo;Wait Wait &amp;hellip; Don&amp;rsquo;t Tell Me!&amp;rdquo; Take the first name of a famous movie director. Write it in upper- and lowercase letters. Rotate the third letter of this name 180° and you&amp;rsquo;ll get the name of the main character in one of this director&amp;rsquo;s most popular movies. Who is it?&lt;/p&gt;
-&lt;/blockquote&gt;</description>
+&lt;p&gt;This week&amp;rsquo;s challenge comes from listener Peter Gwinn, who writes for &amp;ldquo;Wait Wait &amp;hellip; Don&amp;rsquo;t Tell Me!&amp;rdquo; Take the first name of a famous movie director. Write it in upper- and lowercase letters. Rotate the third letter of this name 180° and you&amp;rsquo;ll get the name of the main character in one of this director&amp;rsquo;s most popular movies. Who is it?&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>Here&rsquo;s another great puzzle to code a solution for.</p>
 <p><a href="https://www.npr.org/2023/07/09/1186650754/sunday-puzzle-fill-in-the-blank" target="_blank" rel="noopener">This week&rsquo;s puzzle from NPR</a>:</p>
 <blockquote>
@@ -312,7 +429,7 @@
 <p>A convenient list of all actors, directors, etc. can be found <a href="https://datasets.imdbws.com/name.basics.tsv.gz" target="_blank" rel="noopener">here</a></p>
 <h3 id="to-the-swift">To the Swift!</h3>
 <p>Here&rsquo;s my solution:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>    <span style="color:#66d9ef">func</span> <span style="color:#a6e22e">findAnswers</span>() {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>    <span style="color:#66d9ef">func</span> <span style="color:#a6e22e">findAnswers</span>() {
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">let</span> filePath = Bundle.main.path(forResource:<span style="color:#e6db74">&#34;name.basics&#34;</span>, ofType: <span style="color:#e6db74">&#34;tsv&#34;</span>)
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">let</span> contentData = FileManager.<span style="color:#66d9ef">default</span>.contents(atPath: filePath!)
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">let</span> content = String(data:contentData!, encoding:String.Encoding.utf8)<span style="color:#f92672">!</span>
@@ -353,16 +470,17 @@
 <p>With all the new possibilities that Swift 5.9 Macros allow for, I&rsquo;m sure we won&rsquo;t have to wait too long for developers to make a nice package of String functionality enhancements that would make this sort of thing more concise and intuitive. It will be interesting to see what packages become part of the new mainstream in the near future&hellip;or even become subsumed into the Swift language for future official releases!</p>
 ]]></content:encoded>
     </item>
+    
     <item>
       <title>Countries and Nationalities</title>
       <link>http://localhost:1313/posts/countries-and-nationalities/</link>
       <pubDate>Sun, 12 Mar 2023 18:22:18 -0700</pubDate>
+      
       <guid>http://localhost:1313/posts/countries-and-nationalities/</guid>
       <description>&lt;p&gt;Here&amp;rsquo;s another great puzzle to code a solution for.&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://www.npr.org/2023/03/12/1162867188/sunday-puzzle-around-the-world-in-nine-words&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;This week&amp;rsquo;s puzzle from NPR&lt;/a&gt;:&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;This week&amp;rsquo;s challenge is a spinoff of my on-air puzzle. Name two countries that have consonyms that are nationalities of other countries. In each case, the consonants in the name of the country are the same consonants in the same order as those in the nationality of another country. No extra consonants can appear in either name. The letter Y isn&amp;rsquo;t used.&lt;/p&gt;
-&lt;/blockquote&gt;</description>
+&lt;p&gt;This week&amp;rsquo;s challenge is a spinoff of my on-air puzzle. Name two countries that have consonyms that are nationalities of other countries. In each case, the consonants in the name of the country are the same consonants in the same order as those in the nationality of another country. No extra consonants can appear in either name. The letter Y isn&amp;rsquo;t used.&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>Here&rsquo;s another great puzzle to code a solution for.</p>
 <p><a href="https://www.npr.org/2023/03/12/1162867188/sunday-puzzle-around-the-world-in-nine-words" target="_blank" rel="noopener">This week&rsquo;s puzzle from NPR</a>:</p>
 <blockquote>
@@ -374,7 +492,7 @@
 <p>&hellip;and a list of nationalities <a href="https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/664133/CH_Nationality_List_20171130_v1.csv" target="_blank" rel="noopener">here</a></p>
 <h3 id="to-the-swift">To the Swift!</h3>
 <p>Here&rsquo;s my solution:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>    <span style="color:#66d9ef">func</span> <span style="color:#a6e22e">doPuzzle</span>() async <span style="color:#66d9ef">throws</span> {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>    <span style="color:#66d9ef">func</span> <span style="color:#a6e22e">doPuzzle</span>() async <span style="color:#66d9ef">throws</span> {
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">let</span> countriesUrl = Bundle.main.url(forResource: <span style="color:#e6db74">&#34;countries&#34;</span>, withExtension: <span style="color:#e6db74">&#34;txt&#34;</span>)
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">let</span> countryNames = countriesUrl!.lines
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">var</span> countriesNoVowels: [String: String] = [:]
@@ -439,10 +557,12 @@
 <p>It is still a fun puzzle to code up a solution for though. So, until next week, happy solving!</p>
 ]]></content:encoded>
     </item>
+    
     <item>
       <title>Movie Shmovie</title>
       <link>http://localhost:1313/posts/movie-shmovie/</link>
       <pubDate>Sun, 09 Jan 2022 20:22:36 -0700</pubDate>
+      
       <guid>http://localhost:1313/posts/movie-shmovie/</guid>
       <description>&lt;p&gt;Will Shortz himself has often said that however you want to solve the puzzle is fair game. I couldn’t come up with the solution in a short span today running it only in my head, and I have lots of other things to worry over in my spare cycles this week. That said, I figure why not have fun coding in Swift and solving the puzzle of the week at the same time?&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>Will Shortz himself has often said that however you want to solve the puzzle is fair game. I couldn’t come up with the solution in a short span today running it only in my head, and I have lots of other things to worry over in my spare cycles this week. That said, I figure why not have fun coding in Swift and solving the puzzle of the week at the same time?</p>
@@ -461,7 +581,7 @@
 <p>The <a href="https://www.thefreedictionary.com/5-letter-words.htm" target="_blank" rel="noopener">free dictionary</a> website has a very convenient list of five letter words that are in the Scrabble dictionary and several others. That’ll do nicely: copy and paste into a text file and we’re ready to read it with actual code and do some processing.</p>
 <h3 id="its-swift-time">It&rsquo;s Swift time</h3>
 <p>After firing up Xcode, here is the quick-fire code that will read in each word from the file and total up its point value:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>    <span style="color:#66d9ef">func</span> <span style="color:#a6e22e">doPointTotal</span>() async <span style="color:#66d9ef">throws</span> {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-swift" data-lang="swift"><span style="display:flex;"><span>    <span style="color:#66d9ef">func</span> <span style="color:#a6e22e">doPointTotal</span>() async <span style="color:#66d9ef">throws</span> {
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">let</span> fiveUrl = Bundle.main.url(forResource: <span style="color:#e6db74">&#34;five_letter_words&#34;</span>, withExtension: <span style="color:#e6db74">&#34;txt&#34;</span>)
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">let</span> wordLines = fiveUrl!.lines
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">for</span> <span style="color:#66d9ef">try</span> await line <span style="color:#66d9ef">in</span> wordLines {
@@ -490,63 +610,71 @@
 <p>That’s it for this week! Happy coding and puzzle solving.</p>
 ]]></content:encoded>
     </item>
+    
     <item>
       <title></title>
       <link>http://localhost:1313/apps/apps/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
       <guid>http://localhost:1313/apps/apps/</guid>
       <description>&lt;h1 id=&#34;apps&#34;&gt;Apps&lt;/h1&gt;
 &lt;div class=&#34;row&#34;&gt;
 &lt;div class=&#34;column-1&#34;&gt;
-&lt;p&gt;&lt;a href=&#34;http://localhost:1313/apps/djmood/&#34;&gt;&lt;img alt=&#34;DJ Mood App Icon&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/icons/DJMoodAppIcon.png#center&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/apps/djmood/&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/icons/DJMoodAppIcon.png#center&#34; alt=&#34;DJ Mood App Icon&#34;  /&gt;
+&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class=&#34;column-2&#34;&gt;
 &lt;h2 id=&#34;dj-mood&#34;&gt;&lt;a href=&#34;http://localhost:1313/apps/djmood/&#34;&gt;DJ Mood&lt;/a&gt;&lt;/h2&gt;
 &lt;h3 id=&#34;find-the-perfect-playlist-for-every-mood&#34;&gt;Find the perfect playlist for every mood&lt;/h3&gt;
 &lt;p&gt;DJ Mood unlocks over 250 hidden Apple Music playlists that you can only discover by asking Siri — until now. All beautifully organized by mood, activity, and vibe.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/djmood/id6746470429&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img alt=&#34;Download on the App Store&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/djmood/id6746470429&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center&#34; alt=&#34;Download on the App Store&#34;  /&gt;
+&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class=&#34;row&#34;&gt;
 &lt;div class=&#34;column-1&#34;&gt;
-&lt;p&gt;&lt;a href=&#34;http://localhost:1313/apps/viddiva/&#34;&gt;&lt;img alt=&#34;Vid Diva App Icon&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/screens/Calendar%20iPhone%205.5.png#center&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/apps/viddiva/&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/screens/Calendar%20iPhone%205.5.png#center&#34; alt=&#34;Vid Diva App Icon&#34;  /&gt;
+&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class=&#34;column-2&#34;&gt;
 &lt;h2 id=&#34;vid-diva&#34;&gt;&lt;a href=&#34;http://localhost:1313/apps/viddiva/&#34;&gt;Vid Diva&lt;/a&gt;&lt;/h2&gt;
 &lt;h3 id=&#34;tv-show-and-movie-tracker-for-iphone-and-ipad&#34;&gt;TV show and movie tracker for iPhone and iPad&lt;/h3&gt;
-&lt;p&gt;Vid Diva is for people who want to track the shows and movies they want to watch, are watching, or have watched – all in a single app. Just add shows and movies to Vid Diva and never miss a new episode or premiere!&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://apps.apple.com/us/app/vid-diva/id1569992959&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img alt=&#34;Download on the App Store&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center&#34;&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;
-&lt;/div&gt;</description>
+&lt;p&gt;Vid Diva is for people who want to track the shows and movies they want to watch, are watching, or have watched – all in a single app. Just add shows and movies to Vid Diva and never miss a new episode or premiere!&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h1 id="apps">Apps</h1>
 <div class="row">
 <div class="column-1">
-<p><a href="/apps/djmood/"><img alt="DJ Mood App Icon" decoding="async" loading="lazy" src="/images/icons/DJMoodAppIcon.png#center"></a></p>
+<p><a href="/apps/djmood/"><img loading="lazy" src="/images/icons/DJMoodAppIcon.png#center" alt="DJ Mood App Icon"  />
+</a></p>
 </div>
 <div class="column-2">
 <h2 id="dj-mood"><a href="/apps/djmood/">DJ Mood</a></h2>
 <h3 id="find-the-perfect-playlist-for-every-mood">Find the perfect playlist for every mood</h3>
 <p>DJ Mood unlocks over 250 hidden Apple Music playlists that you can only discover by asking Siri — until now. All beautifully organized by mood, activity, and vibe.</p>
-<p><a href="https://apps.apple.com/us/app/djmood/id6746470429" target="_blank" rel="noopener"><img alt="Download on the App Store" decoding="async" loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center"></a></p>
+<p><a href="https://apps.apple.com/us/app/djmood/id6746470429" target="_blank" rel="noopener"><img loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center" alt="Download on the App Store"  />
+</a></p>
 </div>
 </div>
 <div class="row">
 <div class="column-1">
-<p><a href="/apps/viddiva/"><img alt="Vid Diva App Icon" decoding="async" loading="lazy" src="/images/screens/Calendar%20iPhone%205.5.png#center"></a></p>
+<p><a href="/apps/viddiva/"><img loading="lazy" src="/images/screens/Calendar%20iPhone%205.5.png#center" alt="Vid Diva App Icon"  />
+</a></p>
 </div>
 <div class="column-2">
 <h2 id="vid-diva"><a href="/apps/viddiva/">Vid Diva</a></h2>
 <h3 id="tv-show-and-movie-tracker-for-iphone-and-ipad">TV show and movie tracker for iPhone and iPad</h3>
 <p>Vid Diva is for people who want to track the shows and movies they want to watch, are watching, or have watched – all in a single app. Just add shows and movies to Vid Diva and never miss a new episode or premiere!</p>
-<p><a href="https://apps.apple.com/us/app/vid-diva/id1569992959" target="_blank" rel="noopener"><img alt="Download on the App Store" decoding="async" loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center"></a></p>
+<p><a href="https://apps.apple.com/us/app/vid-diva/id1569992959" target="_blank" rel="noopener"><img loading="lazy" src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center" alt="Download on the App Store"  />
+</a></p>
 </div>
 </div>
 ]]></content:encoded>
     </item>
+    
     <item>
       <title></title>
       <link>http://localhost:1313/apps/djmood/presskit/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
       <guid>http://localhost:1313/apps/djmood/presskit/</guid>
       <description>&lt;h1 id=&#34;dj-mood-press-kit&#34;&gt;DJ Mood Press Kit&lt;/h1&gt;
 &lt;h2 id=&#34;tldr&#34;&gt;TL;DR&lt;/h2&gt;
@@ -587,7 +715,7 @@ No more guessing what to ask Siri or hunting through search. Just open the app, 
 <p><strong>Fully accessible</strong>
 Comprehensive VoiceOver support ensures everyone can navigate by mood and discover great music.</p>
 <h2 id="pricing-and-privacy">Pricing and Privacy</h2>
-<p>DJ Mood is completely free to use. The app doesn&rsquo;t collect personal information or track you — your listening habits are yours alone.</p>
+<p>DJ Mood is completely free to use. The app collects zero data — your listening habits are yours alone.</p>
 <p>If you love the app, you can support development with an optional one-time tip:</p>
 <ul>
 <li>Feeling Nice: $0.99</li>
@@ -693,55 +821,71 @@ Comprehensive VoiceOver support ensures everyone can navigate by mood and discov
 </div>
 ]]></content:encoded>
     </item>
+    
     <item>
       <title></title>
       <link>http://localhost:1313/apps/djmood/privacy/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
       <guid>http://localhost:1313/apps/djmood/privacy/</guid>
       <description>&lt;h1 id=&#34;dj-mood-privacy-policy&#34;&gt;DJ Mood Privacy Policy&lt;/h1&gt;
 &lt;p&gt;This policy applies to all information collected or submitted on DJ Mood&amp;rsquo;s apps for iPhone, iPad, Mac, Apple TV, and any other devices and platforms.&lt;/p&gt;
-&lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;DJ Mood does not collect personal information and does not track you.&lt;/strong&gt;&lt;/p&gt;
-&lt;h2 id=&#34;what-stays-with-you&#34;&gt;What Stays With You&lt;/h2&gt;
-&lt;p&gt;Your settings and your Recently Played list stay with you. Recently Played syncs through your own iCloud account, which we cannot see.&lt;/p&gt;
-&lt;h2 id=&#34;what-the-app-sends-over-the-network&#34;&gt;What the App Sends Over the Network&lt;/h2&gt;
+&lt;h2 id=&#34;data-collection&#34;&gt;Data Collection&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;We do not collect, store, or transmit any personal data.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;DJ Mood operates entirely on your device and does not collect any information about you or your usage of the app. We do not:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Playlist updates:&lt;/strong&gt; To stay current, the app downloads its playlist list from a server we operate. Like any web request, this shows your IP address to that server and its hosting provider. It contains no account information or device identifier.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tips:&lt;/strong&gt; Tips are optional. They are processed by Apple, and we use RevenueCat to handle the purchase. RevenueCat receives an anonymous ID created by the app and the purchase details, along with your IP address as with any web request. We do not receive or store your payment information.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Apple Music:&lt;/strong&gt; Playback and your library are handled by Apple Music under Apple&amp;rsquo;s privacy policy.&lt;/li&gt;
+&lt;li&gt;Collect personal information&lt;/li&gt;
+&lt;li&gt;Track your activity&lt;/li&gt;
+&lt;li&gt;Store your data on our servers&lt;/li&gt;
+&lt;li&gt;Share your information with third parties&lt;/li&gt;
+&lt;li&gt;Use analytics or tracking services&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;We do not:&lt;/p&gt;</description>
+&lt;h2 id=&#34;apple-music-integration&#34;&gt;Apple Music Integration&lt;/h2&gt;
+&lt;p&gt;DJ Mood requires access to Apple Music to play playlists. This permission is handled entirely by Apple through MusicKit:&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h1 id="dj-mood-privacy-policy">DJ Mood Privacy Policy</h1>
 <p>This policy applies to all information collected or submitted on DJ Mood&rsquo;s apps for iPhone, iPad, Mac, Apple TV, and any other devices and platforms.</p>
-<h2 id="summary">Summary</h2>
-<p><strong>DJ Mood does not collect personal information and does not track you.</strong></p>
-<h2 id="what-stays-with-you">What Stays With You</h2>
-<p>Your settings and your Recently Played list stay with you. Recently Played syncs through your own iCloud account, which we cannot see.</p>
-<h2 id="what-the-app-sends-over-the-network">What the App Sends Over the Network</h2>
-<ul>
-<li><strong>Playlist updates:</strong> To stay current, the app downloads its playlist list from a server we operate. Like any web request, this shows your IP address to that server and its hosting provider. It contains no account information or device identifier.</li>
-<li><strong>Tips:</strong> Tips are optional. They are processed by Apple, and we use RevenueCat to handle the purchase. RevenueCat receives an anonymous ID created by the app and the purchase details, along with your IP address as with any web request. We do not receive or store your payment information.</li>
-<li><strong>Apple Music:</strong> Playback and your library are handled by Apple Music under Apple&rsquo;s privacy policy.</li>
-</ul>
-<p>We do not:</p>
+<h2 id="data-collection">Data Collection</h2>
+<p><strong>We do not collect, store, or transmit any personal data.</strong></p>
+<p>DJ Mood operates entirely on your device and does not collect any information about you or your usage of the app. We do not:</p>
 <ul>
 <li>Collect personal information</li>
-<li>Track your activity or share it for advertising</li>
-<li>Sell your data</li>
-<li>Use advertising or analytics services</li>
+<li>Track your activity</li>
+<li>Store your data on our servers</li>
+<li>Share your information with third parties</li>
+<li>Use analytics or tracking services</li>
+</ul>
+<h2 id="apple-music-integration">Apple Music Integration</h2>
+<p>DJ Mood requires access to Apple Music to play playlists. This permission is handled entirely by Apple through MusicKit:</p>
+<ul>
+<li>Your Apple Music authorization is managed by Apple, not by DJ Mood</li>
+<li>Playlist searches and playback are performed using Apple&rsquo;s MusicKit framework</li>
+<li>We do not have access to your Apple Music library data beyond what is necessary to play the playlists you select</li>
+<li>No information about your listening history or preferences is collected or stored by DJ Mood</li>
+</ul>
+<h2 id="tip-jar">Tip Jar</h2>
+<p>DJ Mood offers an optional tip jar for users who wish to support the app&rsquo;s development. All tip jar transactions are processed securely by Apple through the App Store:</p>
+<ul>
+<li>We do not collect or store your payment information</li>
+<li>All purchases are handled by Apple&rsquo;s secure payment system</li>
+<li>We only receive confirmation that a tip was made, not your financial details</li>
 </ul>
 <h2 id="app-intents-and-shortcuts">App Intents and Shortcuts</h2>
-<p>DJ Mood supports Siri, Spotlight, and Shortcuts integration. These features are processed locally on your device and follow Apple&rsquo;s privacy standards for App Intents.</p>
+<p>DJ Mood supports Siri, Spotlight, and Shortcuts integration. These features:</p>
+<ul>
+<li>Are processed locally on your device</li>
+<li>Do not send data to our servers</li>
+<li>Follow Apple&rsquo;s privacy standards for App Intents</li>
+</ul>
 <h2 id="security">Security</h2>
-<p>All network transfers in the DJ Mood app use HTTPS to keep your information and use of the app secure.</p>
+<p>All network data transfers in the DJ Mood app use HTTPS to keep your information and use of the app secure.</p>
 <h2 id="california-online-privacy-protection-act-compliance">California Online Privacy Protection Act Compliance</h2>
-<p>We comply with the California Online Privacy Protection Act. We therefore will not distribute your personal information to outside parties without your consent. (We collect no personal information anyway.)</p>
+<p>We comply with the California Online Privacy Protection Act. We therefore will not distribute your personal information to outside parties without your consent. (We collect no personal information anyway!)</p>
 <h2 id="childrens-online-privacy-protection-act-compliance">Children&rsquo;s Online Privacy Protection Act Compliance</h2>
-<p>We never collect or maintain information at our website from those we actually know are under 13, and no part of our website is structured to attract anyone under 13. Since DJ Mood does not collect personal information, the app is safe for users of all ages who have access to Apple Music.</p>
+<p>We never collect or maintain information at our website from those we actually know are under 13, and no part of our website is structured to attract anyone under 13. Since DJ Mood does not collect any data at all, the app is safe for users of all ages who have access to Apple Music.</p>
 <h2 id="information-for-european-union-customers">Information for European Union Customers</h2>
 <p>Information may be processed, stored, and used outside of the country in which you are located. Data privacy laws vary across jurisdictions, and different laws may be applicable to your data depending on where it is processed, stored, or used.</p>
 <h2 id="your-rights">Your Rights</h2>
-<p>Since DJ Mood does not collect personal information, there is no personal data for us to access, modify, or delete. Your Recently Played list can be managed through your iCloud settings.</p>
+<p>Since DJ Mood does not collect any personal data, there is no data to access, modify, or delete. You maintain complete privacy while using the app.</p>
 <h2 id="your-consent">Your Consent</h2>
 <p>By using our site or apps, you consent to our privacy policy.</p>
 <h2 id="contacting-us">Contacting Us</h2>
@@ -749,127 +893,98 @@ Comprehensive VoiceOver support ensures everyone can navigate by mood and discov
 <h3 id="changes-to-this-policy">Changes to this policy</h3>
 <ul>
 <li>November 27, 2025: First published.</li>
-<li>October 23, 2026: Clarified network use (playlist updates and RevenueCat for tips) and replaced &ldquo;zero data&rdquo; wording with &ldquo;no personal information, no tracking.&rdquo;</li>
 </ul>
 ]]></content:encoded>
     </item>
+    
     <item>
       <title></title>
       <link>http://localhost:1313/apps/owl/privacy/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
       <guid>http://localhost:1313/apps/owl/privacy/</guid>
       <description>&lt;h1 id=&#34;owl-privacy-policy&#34;&gt;OWL Privacy Policy&lt;/h1&gt;
-&lt;p&gt;This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by Mark Powell (&amp;ldquo;I&amp;rdquo;, &amp;ldquo;me&amp;rdquo;). Where the apps differ, this policy says so.&lt;/p&gt;
-&lt;h2 id=&#34;in-short&#34;&gt;In short&lt;/h2&gt;
+&lt;p&gt;This policy applies to all information collected or submitted on OWL&amp;rsquo;s apps for iPhone, iPad, and any other devices and platforms.&lt;/p&gt;
+&lt;h2 id=&#34;camera-and-photo-library-access&#34;&gt;Camera and Photo Library Access&lt;/h2&gt;
+&lt;p&gt;OWL requires camera and photo library access to detect and translate characters in images:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;OWL reads signs on your device. It does not upload your camera view, your photos or what it reads to me.&lt;/li&gt;
-&lt;li&gt;OWL has no ads and no accounts, and I do not sell your information.&lt;/li&gt;
-&lt;li&gt;OWL does use the internet for some things. It asks my server for the key that unlocks its model, it uses RevenueCat for purchases, and Memories can use your location, a map service and, on iPhone and iPad, iCloud.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Camera Access&lt;/strong&gt;: Used for real-time character detection. All processing happens on your device using CoreML. Camera frames are not saved, uploaded, or transmitted.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photo Library Access&lt;/strong&gt;: Used to analyze images you select. Photos are processed locally on your device and never leave your phone.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;On-Device Processing&lt;/strong&gt;: All image analysis is performed using Apple&amp;rsquo;s Vision and CoreML frameworks directly on your device. No images are sent to servers or third parties.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id=&#34;camera-and-photos&#34;&gt;Camera and photos&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Camera.&lt;/strong&gt; OWL uses the camera to find and read fictional alphabets. The camera view is processed on your device.&lt;/p&gt;</description>
+&lt;h2 id=&#34;machine-learning-models&#34;&gt;Machine Learning Models&lt;/h2&gt;
+&lt;p&gt;OWL uses an on-device model for character detection:&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h1 id="owl-privacy-policy">OWL Privacy Policy</h1>
-<p>This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by Mark Powell (&ldquo;I&rdquo;, &ldquo;me&rdquo;). Where the apps differ, this policy says so.</p>
-<h2 id="in-short">In short</h2>
+<p>This policy applies to all information collected or submitted on OWL&rsquo;s apps for iPhone, iPad, and any other devices and platforms.</p>
+<h2 id="camera-and-photo-library-access">Camera and Photo Library Access</h2>
+<p>OWL requires camera and photo library access to detect and translate characters in images:</p>
 <ul>
-<li>OWL reads signs on your device. It does not upload your camera view, your photos or what it reads to me.</li>
-<li>OWL has no ads and no accounts, and I do not sell your information.</li>
-<li>OWL does use the internet for some things. It asks my server for the key that unlocks its model, it uses RevenueCat for purchases, and Memories can use your location, a map service and, on iPhone and iPad, iCloud.</li>
+<li><strong>Camera Access</strong>: Used for real-time character detection. All processing happens on your device using CoreML. Camera frames are not saved, uploaded, or transmitted.</li>
+<li><strong>Photo Library Access</strong>: Used to analyze images you select. Photos are processed locally on your device and never leave your phone.</li>
+<li><strong>On-Device Processing</strong>: All image analysis is performed using Apple&rsquo;s Vision and CoreML frameworks directly on your device. No images are sent to servers or third parties.</li>
 </ul>
-<h2 id="camera-and-photos">Camera and photos</h2>
-<p><strong>Camera.</strong> OWL uses the camera to find and read fictional alphabets. The camera view is processed on your device.</p>
-<p><strong>Photos you choose.</strong> You can give OWL a picture with the system photo picker or by sharing it to OWL. OWL reads it on your device. OWL does not look through the rest of your library.</p>
-<p><strong>Today&rsquo;s captures.</strong> When you capture a scan, OWL stores the picture, including copies without the glyphs drawn on it, and what it read. These stay on your device and are not backed up. OWL&rsquo;s day ends at 4 AM. OWL removes the previous day&rsquo;s captures the next time it runs after that.</p>
-<p><strong>Saving and sharing.</strong> A picture leaves OWL only when you save or share it. Saved and shared pictures do not carry your location. Pictures from the free version carry an OWL watermark with a link to the OWL web page. On iPhone and iPad, OWL asks for permission to add pictures to your photo library.</p>
-<h2 id="memories">Memories</h2>
-<p>Memories keeps the scans that you choose to keep. It holds their pictures, what OWL read, the date and time, the place if you allowed location, your day names and notes, and photos that you add to a day. Adding to Memories needs OWL+.</p>
-<p>I cannot see your memories. They are not stored on my server.</p>
+<h2 id="machine-learning-models">Machine Learning Models</h2>
+<p>OWL uses an on-device model for character detection:</p>
 <ul>
-<li><strong>Android:</strong> memories are stored on your phone. They are not included in Google&rsquo;s cloud backup. On Android 12 and later, a phone-to-phone transfer to a new phone can copy them.</li>
-<li><strong>iPhone and iPad:</strong> memories are stored on your device and, if iCloud is on, in your own private iCloud database so that they sync between your devices. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s privacy policy</a> applies to iCloud. If you choose items from Apple&rsquo;s Journaling Suggestions, OWL adds only the photos and places that you pick.</li>
+<li>The ML model is downloaded once during app installation</li>
+<li>All inference (character detection) runs locally on your device</li>
+<li>No detection data is collected, stored, or transmitted</li>
+<li>Your images and detection results remain completely private</li>
 </ul>
-<p><strong>Export and import (Android).</strong> You can export your memories as a zip file to a place that you choose. The file includes your pictures, notes, times and places, with their coordinates. It is not encrypted. Anyone who has the file can see where you were, so take care where you keep it or send it.</p>
-<h2 id="location">Location</h2>
-<p>OWL can record where a scan was made. This is optional, and OWL works without it.</p>
+<h2 id="revenuecat-for-subscriptions">RevenueCat for Subscriptions</h2>
+<p>OWL uses RevenueCat to manage subscriptions and in-app purchases:</p>
 <ul>
-<li>OWL asks before it uses your location. You can allow precise or approximate location.</li>
-<li>OWL reads your location only while you use the app, when you capture a scan or keep a recent one. It never reads it in the background.</li>
-<li>To name the place, OWL sends the coordinates to the system&rsquo;s place-name service: Google on Android, Apple on iPhone and iPad.</li>
-<li>To show a day&rsquo;s map, the map service receives the area and the places shown: Google Maps on Android, Apple Maps on iPhone and iPad.</li>
-<li>The coordinates and place name are stored with the scan on your device. They are also in your Android export files, and in your iCloud database on iPhone and iPad.</li>
+<li>An anonymous user ID is generated for purchase management</li>
+<li>RevenueCat does not track any personal information about you</li>
+<li>No information about what you detect or translate is shared with RevenueCat</li>
+<li>RevenueCat only processes subscription status and purchase receipts</li>
 </ul>
-<p>You can turn location off in your device&rsquo;s settings. That does not remove places that are already stored. To remove one, delete the scan or the item that has it.</p>
-<h2 id="google-maps">Google Maps</h2>
-<p>OWL for Android uses Google Maps features and content. Your use of them is subject to the <a href="https://maps.google.com/help/terms_maps/" target="_blank" rel="noopener">Google Maps/Google Earth Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>, which is part of this policy by reference.</p>
-<p>The Google Maps software in the app sends Google information such as your IP address, device model, Android and software versions, crash reports and identifiers that Google describes as pseudonymous. Google uses it to run and improve its services.</p>
-<h2 id="the-model-key-and-device-checks">The model key and device checks</h2>
-<p>OWL&rsquo;s reading model is built into the app and locked with encryption. To unlock it, OWL asks my server for a key. It does this when you first use OWL and about once a month after that. The request contains no pictures, readings or location. The server first checks that the request comes from a genuine copy of OWL.</p>
-<p><strong>Android.</strong> OWL uses Google&rsquo;s Play Integrity API. Google creates a signed statement about the app and device: the app&rsquo;s name, version and signature, whether it was installed through Google Play, and whether the device passes Google&rsquo;s checks. OWL sends the statement to my server, and my server asks Google to open it. My server does not keep the statement. To limit abuse, it keeps a count of requests for each IP address for up to two days. See the <a href="https://developer.android.com/google/play/integrity/terms" target="_blank" rel="noopener">Play Integrity terms</a>.</p>
-<p><strong>iPhone and iPad.</strong> OWL uses Apple&rsquo;s App Attest. OWL sends my server an attestation from your device. The server stores the public key from it, a counter and the date. They do not contain your name or Apple Account.</p>
-<p>My server runs on Cloudflare, which processes your IP address to deliver the request. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare&rsquo;s privacy policy</a>.</p>
-<h2 id="purchases">Purchases</h2>
-<p>Apple or Google handles payment. I do not receive your card details.</p>
-<p>OWL uses <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> to handle OWL+ purchases. RevenueCat creates a random ID for your installation and receives your purchase history, with technical details such as your app version, device type and operating system. It can estimate your country from your IP address. OWL does not give RevenueCat your name, email address, pictures, readings or location. I use this information to unlock OWL+, to restore purchases and to see how sales are going.</p>
-<p>Google Play&rsquo;s billing software can also send Google diagnostic information about purchases.</p>
-<h2 id="who-receives-information">Who receives information</h2>
-<p>I do not sell your information or share it for advertising. OWL has no analytics or tracking tools of my own. The services below receive the information described above:</p>
-<table>
-	<thead>
-			<tr>
-					<th>Service</th>
-					<th>Used for</th>
-			</tr>
-	</thead>
-	<tbody>
-			<tr>
-					<td>Apple or Google</td>
-					<td>Payment, device checks, place names, maps, iCloud sync (Apple)</td>
-			</tr>
-			<tr>
-					<td>RevenueCat</td>
-					<td>Purchases</td>
-			</tr>
-			<tr>
-					<td>Cloudflare</td>
-					<td>Hosting my key server</td>
-			</tr>
-	</tbody>
-</table>
-<p>These services can process information in the United States and other countries. I may also disclose information if the law requires it.</p>
+<p>For more information about RevenueCat&rsquo;s privacy practices, see their <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+<h2 id="data-collection">Data Collection</h2>
+<p><strong>We do not collect, store, or transmit any personal data or usage information.</strong></p>
+<p>OWL operates entirely on your device and does not collect information about you or your usage of the app. We do not:</p>
+<ul>
+<li>Collect personal information</li>
+<li>Track your activity or what you detect</li>
+<li>Store your photos or detection results on our servers</li>
+<li>Share your information with third parties</li>
+<li>Use analytics or tracking services</li>
+<li>Upload images to the cloud</li>
+</ul>
 <h2 id="security">Security</h2>
-<p>OWL connects to my server and to RevenueCat with HTTPS. On your device, your OWL files are in storage that is private to the app. Files that you export, save or share are not protected by OWL.</p>
-<h2 id="how-long-information-is-kept-and-how-to-delete-it">How long information is kept, and how to delete it</h2>
+<p>All network data transfers in the OWL app (for subscription verification only) use HTTPS to keep your information secure.</p>
+<h2 id="third-party-links-and-content">Third-party links and content</h2>
+<p>OWL is an independent tool for fictional alphabet detection and is not affiliated with or endorsed by any entertainment franchises.</p>
+<h2 id="california-online-privacy-protection-act-compliance">California Online Privacy Protection Act Compliance</h2>
+<p>We comply with the California Online Privacy Protection Act. We therefore will not distribute your personal information to outside parties without your consent. (We collect no personal information anyway!)</p>
+<h2 id="childrens-online-privacy-protection-act-compliance">Children&rsquo;s Online Privacy Protection Act Compliance</h2>
+<p>We never collect or maintain information at our website from those we actually know are under 13, and no part of our website is structured to attract anyone under 13. Since OWL does not collect any data at all, the app is safe for users of all ages.</p>
+<h2 id="information-for-european-union-customers">Information for European Union Customers</h2>
+<p>OWL processes all data locally on your device. No personal information is transmitted to servers. Subscription data processed by RevenueCat may be stored outside of the EU, but this data is limited to anonymous purchase receipts and subscription status.</p>
+<h2 id="your-rights">Your Rights</h2>
+<p>Since OWL does not collect any personal data beyond anonymous subscription management, there is minimal data to access, modify, or delete. You maintain complete privacy while using the app.</p>
+<p>To manage your subscription data:</p>
 <ul>
-<li><strong>Today&rsquo;s captures:</strong> removed as described above.</li>
-<li><strong>Memories:</strong> until you delete them. Removing the app or clearing its data deletes the copy on that device. On iPhone and iPad, the iCloud copy stays until you delete the memories in OWL or delete OWL&rsquo;s data in your iCloud settings.</li>
-<li><strong>Files you exported, saved or shared:</strong> until you delete them. I cannot delete copies that you gave to others.</li>
-<li><strong>Key server:</strong> the Android request count for up to two days. The iPhone and iPad attestation records are kept until I delete them.</li>
-<li><strong>Purchase records:</strong> kept by RevenueCat, Apple and Google. Email me to ask me to delete your RevenueCat record. Include the order number from your receipt so that I can find it. Apple and Google keep their own records under their own policies.</li>
+<li>View and manage subscriptions through the iOS Settings app</li>
+<li>Cancel subscriptions at any time through App Store settings</li>
+<li>Contact us if you need assistance with subscription-related data</li>
 </ul>
-<p>Removing OWL does not cancel a subscription. Cancel it in Google Play or in your Apple account settings.</p>
-<h2 id="your-rights">Your rights</h2>
-<p>Depending on where you live, including the European Union, the United Kingdom and California, you can ask to see, correct or delete personal information about you, or object to how it is used. Email me. I may not be able to find records that are not linked to anything that identifies you. You can also complain to your local data protection authority.</p>
-<h2 id="children">Children</h2>
-<p>OWL is not directed to children under 13, and I do not knowingly collect personal information from them. If you think a child has given me personal information, email me and I will delete it.</p>
-<h2 id="affiliation">Affiliation</h2>
-<p>OWL is an independent app. It is not affiliated with or endorsed by any entertainment franchise.</p>
-<p>Aurebesh is a trademark of Lucasfilm Ltd. and its affiliates. This app is not affiliated with, endorsed by, or sponsored by Lucasfilm Ltd. or the Walt Disney Company.</p>
-<h2 id="changes">Changes</h2>
-<p>I can change this policy. The new version appears on this page with a new date.</p>
-<h2 id="contact">Contact</h2>
-<p>Email <a href="mailto:xeno@decodewithowl.com">xeno@decodewithowl.com</a>.</p>
-<hr>
+<h2 id="your-consent">Your Consent</h2>
+<p>By using our apps, you consent to our privacy policy.</p>
+<h2 id="contacting-us">Contacting Us</h2>
+<p>If you have questions regarding this privacy policy, you may contact us through the App Store or via email. Please note that data management should be done within the iOS Settings app, not via email requests, for security reasons.</p>
+<h3 id="changes-to-this-policy">Changes to this policy</h3>
 <ul>
-<li>December 14, 2026: added a trademark notice to Affiliation.</li>
-<li>December 10, 2026: added OWL for Android, Memories, location, maps, device checks and purchase details.</li>
-<li>December 30, 2024: first published.</li>
+<li>December 30, 2024: First published.</li>
 </ul>
 ]]></content:encoded>
     </item>
+    
     <item>
       <title></title>
       <link>http://localhost:1313/apps/viddiva/presskit/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
       <guid>http://localhost:1313/apps/viddiva/presskit/</guid>
       <description>&lt;h1 id=&#34;vid-diva-press-kit&#34;&gt;Vid Diva Press Kit&lt;/h1&gt;
 &lt;h2 id=&#34;tldr&#34;&gt;TL;DR&lt;/h2&gt;
@@ -1026,10 +1141,12 @@ Comprehensive VoiceOver support ensures everyone can navigate by mood and discov
 </div>
 </div>]]></content:encoded>
     </item>
+    
     <item>
       <title></title>
       <link>http://localhost:1313/apps/viddiva/privacy/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
       <guid>http://localhost:1313/apps/viddiva/privacy/</guid>
       <description>&lt;h1 id=&#34;vid-diva-privacy-policy&#34;&gt;Vid Diva Privacy Policy&lt;/h1&gt;
 &lt;p&gt;This policy applies to all information collected or submitted on Vid Diva’s website and our apps for iPhone and any other devices and platforms.&lt;/p&gt;
@@ -1065,82 +1182,6 @@ Comprehensive VoiceOver support ensures everyone can navigate by mood and discov
 </ul>
 ]]></content:encoded>
     </item>
-    <item>
-      <title>OWL for Android Terms of Use</title>
-      <link>http://localhost:1313/apps/owl/terms/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/apps/owl/terms/</guid>
-      <description>&lt;p&gt;These terms apply to OWL for Android, an app by Mark Powell (&amp;ldquo;I&amp;rdquo;, &amp;ldquo;me&amp;rdquo;). By using OWL, you agree to them. If you do not agree, do not use the app.&lt;/p&gt;
-&lt;h2 id=&#34;what-owl-does&#34;&gt;What OWL does&lt;/h2&gt;
-&lt;p&gt;OWL uses your phone&amp;rsquo;s camera, or a picture you choose, to find and read fictional alphabets.&lt;/p&gt;
-&lt;p&gt;OWL can read a sign wrongly or miss it. Do not rely on it for safety, directions or any other important decision.&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p>These terms apply to OWL for Android, an app by Mark Powell (&ldquo;I&rdquo;, &ldquo;me&rdquo;). By using OWL, you agree to them. If you do not agree, do not use the app.</p>
-<h2 id="what-owl-does">What OWL does</h2>
-<p>OWL uses your phone&rsquo;s camera, or a picture you choose, to find and read fictional alphabets.</p>
-<p>OWL can read a sign wrongly or miss it. Do not rely on it for safety, directions or any other important decision.</p>
-<p>OWL is an independent app. It is not affiliated with or endorsed by any entertainment franchise.</p>
-<h2 id="your-licence">Your licence</h2>
-<p>You may use OWL on devices that you own or control, for your own non-commercial or personal use. You may share the pictures that you make with it. You may not sell the app, copy it for others, or take it apart, except where the law allows this. Open-source parts of OWL have their own licences, which are listed in the app under Settings.</p>
-<h2 id="using-the-camera">Using the camera</h2>
-<p>Respect other people&rsquo;s privacy and the rules of the places that you visit.</p>
-<h2 id="owl">OWL+</h2>
-<p>You can use OWL for free. OWL+ is an optional purchase that adds features, such as saving your scans as memories and sharing pictures without the OWL watermark. The app describes what OWL+ includes when you buy it.</p>
-<p>There are three plans:</p>
-<table>
-	<thead>
-			<tr>
-					<th>Plan</th>
-					<th>How long it lasts</th>
-					<th>Does it renew?</th>
-			</tr>
-	</thead>
-	<tbody>
-			<tr>
-					<td>Trip Pass</td>
-					<td>7 days</td>
-					<td>No. It ends by itself.</td>
-			</tr>
-			<tr>
-					<td>Annual</td>
-					<td>1 year</td>
-					<td>Yes, every year until you cancel.</td>
-			</tr>
-			<tr>
-					<td>Lifetime</td>
-					<td>For as long as OWL is offered</td>
-					<td>No. You pay once.</td>
-			</tr>
-	</tbody>
-</table>
-<p>&ldquo;Lifetime&rdquo; means the life of the app, not your lifetime.</p>
-<h3 id="payment">Payment</h3>
-<p>You pay through Google Play, which shows the price before you buy. Google Play handles your payment, so <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play&rsquo;s terms</a> also apply. I do not receive your card details.</p>
-<h3 id="renewal-and-cancelling">Renewal and cancelling</h3>
-<p>The Annual plan renews automatically at the price shown by Google Play. To cancel, open <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">your subscriptions in Google Play</a>. Cancel before the renewal date to avoid the next charge. OWL+ stays active until the end of the period that you paid for. Removing the app does not cancel your subscription.</p>
-<p>If the price changes, Google Play tells you first, and you can cancel.</p>
-<h3 id="refunds">Refunds</h3>
-<p>Google Play handles refunds under its <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">refund policy</a>. If you have a problem with a purchase, you can also email me. Nothing in these terms limits any right to a refund or to cancel that the law gives you.</p>
-<h3 id="restoring-a-purchase">Restoring a purchase</h3>
-<p>Your purchase belongs to your Google account. On a new phone, or after reinstalling, open Settings in OWL and select Restore purchases.</p>
-<h3 id="when-owl-ends">When OWL+ ends</h3>
-<p>Your memories stay on your phone. You can still view, share, export, import and delete them. You cannot add new ones, and pictures that you share carry the OWL watermark again.</p>
-<h2 id="your-pictures-and-memories">Your pictures and memories</h2>
-<p>Your pictures, notes and memories are yours. OWL keeps them on your phone, not on my servers. Removing the app or clearing its data deletes them, and I cannot get them back. Export a copy to keep them safe.</p>
-<p>The <a href="/apps/owl/privacy/">privacy policy</a> explains what information OWL uses.</p>
-<h2 id="maps">Maps</h2>
-<p>OWL includes Google Maps features and content. Your use of them is subject to the <a href="https://maps.google.com/help/terms_maps/" target="_blank" rel="noopener">Google Maps/Google Earth Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
-<h2 id="no-guarantee">No guarantee</h2>
-<p>OWL is provided &ldquo;as is&rdquo;. I try to keep it working well, but I do not promise that it will be free of errors, always available, or supported on every device.</p>
-<h2 id="limit-of-liability">Limit of liability</h2>
-<p>As far as the law allows, I am not responsible for indirect loss or for lost data. My total liability to you is limited to the amount that you paid for OWL+ in the 12 months before the claim.</p>
-<p>Some places do not allow these limits. Nothing in these terms removes a right that the law says cannot be removed.</p>
-<h2 id="changes">Changes</h2>
-<p>I can change these terms. The new version appears on this page with a new date. A change does not take away anything that you have already paid for.</p>
-<h2 id="contact">Contact</h2>
-<p>Email <a href="mailto:xeno@decodewithowl.com">xeno@decodewithowl.com</a>.</p>
-<hr>
-<p>Last updated: December 10, 2026</p>
-]]></content:encoded>
-    </item>
+    
   </channel>
 </rss>
