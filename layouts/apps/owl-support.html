@@ -1,0 +1,77 @@
+{{- /* OWL support page. Standalone like the landing page (no baseof). Copy is in data/owl_support.yaml. */ -}}
+{{- $d := hugo.Data.owl -}}
+{{- $s := hugo.Data.owl_support -}}
+{{- $mode := os.Getenv "HUGO_OWL_MODE" | default $d.mode -}}
+{{- $css := resources.Get "css/owl-landing.css" | minify | fingerprint -}}
+<!DOCTYPE html>
+<html lang="en" data-mode="{{ $mode }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }} · {{ $d.name }}</title>
+  <meta name="description" content="{{ .Description }}">
+  <meta name="theme-color" content="#06121E">
+  <link rel="icon" type="image/png" href="/images/owl/owl-icon.png">
+  <link rel="apple-touch-icon" href="/images/owl/owl-icon.png">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="preload" href="/fonts/owl/owl-cinzel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="bar__mark" href="/apps/owl/"><img src="/images/owl/xeno.svg" alt="" width="28" height="26"><span>OWL</span></a>
+    <a class="bar__site" href="/apps/owl/">Back to OWL</a>
+  </header>
+  <main id="main" class="section support">
+    <p class="eyebrow">Support</p>
+    <h1>How can we help?</h1>
+    <p class="lede">Most problems have a quick fix below. If yours is not there, write to us and we will help. We usually reply within {{ $s.reply_time }}.</p>
+
+    <section class="glass support__contact" aria-labelledby="contact">
+      <h2 id="contact">Contact us</h2>
+      <p><a class="btn btn--primary" href="mailto:{{ $d.support_email }}?subject=OWL%20App%20Support">Email {{ $d.support_email }}</a></p>
+      <p>To help us fix it faster, please include:</p>
+      <ul>
+        {{ range $s.needs }}<li>{{ . }}</li>{{ end }}
+      </ul>
+      {{ if eq $mode "beta" }}<p>Testing the beta? You can also use TestFlight’s Send Beta Feedback, which attaches a screenshot for you.</p>{{ end }}
+      <p class="support__note">Please do not send passwords or payment details. We will never ask for them.</p>
+    </section>
+
+    {{ range $s.groups }}
+    <section class="support__group" aria-labelledby="g-{{ .title | anchorize }}">
+      <h2 id="g-{{ .title | anchorize }}">{{ .title }}</h2>
+      <div class="faq">
+        {{ range .items }}<details class="glass"><summary>{{ .q }}</summary><p>{{ .a }}</p></details>{{ end }}
+      </div>
+    </section>
+    {{ end }}
+
+    <section class="support__group" aria-labelledby="devices">
+      <h2 id="devices">What you need</h2>
+      <ul class="support__list">
+        {{ range $s.requirements }}<li><strong>{{ .platform }}:</strong> {{ .text }}</li>{{ end }}
+      </ul>
+    </section>
+
+    <section class="support__group" aria-labelledby="more">
+      <h2 id="more">More</h2>
+      <ul class="support__list">
+        <li><a href="/apps/owl/privacy/">Privacy Policy</a></li>
+        <li><a href="/apps/owl/terms/">Terms of Use</a></li>
+        <li><a href="/apps/owl/">About OWL</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="foot">
+    <nav aria-label="Legal">
+      <a href="/apps/owl/privacy/">Privacy Policy</a>
+      <a href="/apps/owl/terms/">Terms of Use</a>
+      <a href="mailto:{{ $d.support_email }}">Support</a>
+    </nav>
+    <p>OWL is an independent app, not affiliated with or endorsed by any entertainment franchise.</p>
+    <p>Made by Mark Powell</p>
+  </footer>
+</body>
+</html>
