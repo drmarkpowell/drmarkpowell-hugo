@@ -185,3 +185,14 @@ html.js .sign__english { display: none; }
 
 /* Without JavaScript the name box cannot work, so it is left out. */
 html.no-js [data-writer] { display: none; }
+
+/* Support page (layouts/apps/owl-support.html) */
+.support { padding-top: clamp(5.5rem, 12vw, 8rem); max-width: 48rem; }
+.support h1 { margin-bottom: 0.4em; }
+.support__contact { padding: 1.5rem 1.5rem 1rem; margin-block: 2rem 1rem; }
+.support__contact h2, .support__group h2 { font-size: 1.5rem; }
+.support__contact ul, .support__list { padding-left: 1.2rem; }
+.support__note { color: var(--muted); font-size: 0.95rem; }
+.support__group { margin-top: 3rem; }
+.support__group .faq { max-width: none; }
+.support__list li { margin-bottom: 0.4rem; }
