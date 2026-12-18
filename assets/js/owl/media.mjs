@@ -1,6 +1,6 @@
 /**
  * Real-app clips. Each <figure class="clip" data-clip data-poster> starts as its poster image. A <video> is added
- * (sources: WebM then MP4) when the figure is within a screen of the viewport, plays muted and looped while visible,
+ * (sources: MP4 then WebM; Safari loops H.264 reliably and VP9 WebM poorly) when the figure is within a screen of the viewport, plays muted and looped while visible,
  * and pauses when off-screen or when the tab is hidden. If autoplay is blocked, or Reduce Motion is on, the poster
  * stays and a Play button starts the clip.
  *
@@ -38,14 +38,14 @@ export function setupMedia(root, { reduced }) {
     video.preload = 'metadata';
     video.setAttribute('aria-hidden', 'true');
     video.poster = clip.figure.dataset.poster || '';
-    for (const [ext, type] of [['webm', 'video/webm'], ['mp4', 'video/mp4']]) {
+    for (const [ext, type] of [['mp4', 'video/mp4'], ['webm', 'video/webm']]) {
       const source = document.createElement('source');
       source.src = `/images/owl/clips/${clip.name}.${ext}`;
       source.type = type;
       video.append(source);
     }
     // A missing file leaves the poster in place; no error UI. An error on the first source only means the browser
-    // moves on to the next one (WebM, then MP4), so only the last source, or the video itself, marks the clip failed.
+    // moves on to the next one (MP4, then WebM), so only the last source, or the video itself, marks the clip failed.
     const fail = () => { clip.failed = true; clip.button.hidden = true; };
     video.addEventListener('error', fail);
     // The browser can pause a clip by itself (power saving, a decode hiccup). If it should be playing, try once more;
