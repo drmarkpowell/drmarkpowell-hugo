@@ -53,6 +53,7 @@ export function startStarfield(canvas, { reduced }) {
   const resize = () => {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const rect = canvas.getBoundingClientRect();
+    if (rect.width < 1 || rect.height < 1) return;   // not laid out yet; the observer calls again when it is
     w = rect.width;
     h = rect.height;
     canvas.width = Math.max(1, Math.round(w * dpr));
@@ -90,7 +91,11 @@ export function startStarfield(canvas, { reduced }) {
   observer?.observe(canvas);
   const onVisibility = () => update();
   document.addEventListener('visibilitychange', onVisibility);
-  window.addEventListener('resize', resize);
+  // The canvas can change size without the window doing so (fonts load, `svh` units shift, layout moves), and a
+  // buffer left at the old size is stretched, which makes the stars huge. Follow the canvas itself.
+  const sizeObserver = 'ResizeObserver' in window ? new ResizeObserver(() => resize()) : null;
+  sizeObserver?.observe(canvas);
+  if (!sizeObserver) window.addEventListener('resize', resize);
   resize();
   update();
 
@@ -99,6 +104,7 @@ export function startStarfield(canvas, { reduced }) {
       if (raf) cancelAnimationFrame(raf);
       raf = 0;
       observer?.disconnect();
+      sizeObserver?.disconnect();
       document.removeEventListener('visibilitychange', onVisibility);
       window.removeEventListener('resize', resize);
     },
