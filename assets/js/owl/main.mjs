@@ -7,6 +7,7 @@ import { observeSections } from './scroll.mjs';
 import { setupWriter } from './writer.mjs';
 import { setupMedia } from './media.mjs';
 import { setupMenu } from './menu.mjs';
+import { setupScrollCue } from './scrollCue.mjs';
 
 const root = document.documentElement;
 root.classList.remove('no-js');
@@ -26,6 +27,7 @@ const hero = document.getElementById('hero');
 if (hero) controllers.push(startHero(hero, { reduced: motion.matches(), alphabets }));
 
 setupMenu(document);
+controllers.push(setupScrollCue(document));
 
 const writer = document.querySelector('[data-writer]');
 if (writer) setupWriter(writer, alphabets);
