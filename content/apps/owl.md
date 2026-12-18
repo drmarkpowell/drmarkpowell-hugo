@@ -54,4 +54,4 @@ Other translation apps upload your photos to the cloud. OWL processes everything
 [![Download on the App Store](/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg#center)](https://apps.apple.com/us/app/owl/APPID)
 -->
 
-[Privacy Policy](/apps/owl/privacy)
+[Privacy Policy](/apps/owl/privacy) | [Terms of Use](/apps/owl/terms)
