@@ -57,11 +57,43 @@ def check_common(out: Path, html: str, label: str) -> None:
         check(re.search(rf"\b{re.escape(word)}\b", text, re.I) is None, f"{label}: banned word '{word}'")
 
 
+ALPHABETS = ["Aurebesh", "Celestial", "Droid", "Ancestral", "Cosmic", "Helix", "Relic"]
+FAQ = [
+    "Is it free?", "Which alphabets can it read?", "Does it work offline?", "What about my photos?",
+    "Is there an Android version?", "Why is there a small OWL mark on shared pictures?",
+]
+SUPPORT = "xeno@decodewithowl.com"
+
+
+def check_content(html: str, label: str) -> None:
+    text = re.sub(r"<[^>]+>", " ", html)
+    for name in ALPHABETS:
+        check(name in text, f"{label}: alphabet {name} missing")
+    for q in FAQ:
+        check(q in text, f"{label}: FAQ '{q}' missing")
+    for price in ["$4.99", "$14.99", "$39.99"]:
+        check(price in text, f"{label}: price {price} missing")
+    check("US prices" in text, f"{label}: prices not labelled US")
+
+
 def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / "beta"
         build(out)
-        check_common(out, page(out), "beta")
+        html = page(out)
+        check_common(out, html, "beta")
+        check_content(html, "beta")
+        check("Join the iPhone beta" in html, "beta: join button missing")
+        check(f"mailto:{SUPPORT}?subject=OWL%20beta" in html, "beta: mailto fallback missing")
+        check("Download on the App Store" not in html, "beta: store badge shown in beta mode")
+
+        launch = Path(tmp) / "launch"
+        build(launch, {"HUGO_OWL_MODE": "launch"})
+        lhtml = page(launch)
+        check_common(launch, lhtml, "launch")
+        check("Download on the App Store" in lhtml, "launch: App Store badge missing")
+        check("Get it on Google Play" in lhtml, "launch: Google Play button missing")
+        check("Join the iPhone beta" not in lhtml, "launch: beta button still shown")
     if failures:
         print("FAIL")
         for f in failures:

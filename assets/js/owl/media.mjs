@@ -1,0 +1,97 @@
+/**
+ * Real-app clips. Each <figure class="clip" data-clip data-poster> starts as its poster image. A <video> is added
+ * (sources: WebM then MP4) when the figure is within a screen of the viewport, plays muted and looped while visible,
+ * and pauses when off-screen or when the tab is hidden. If autoplay is blocked, or Reduce Motion is on, the poster
+ * stays and a Play button starts the clip.
+ *
+ * @param {ParentNode} root
+ * @param {{reduced: boolean}} opts
+ * @returns {{setReduced(r: boolean): void}}
+ */
+export function setupMedia(root, { reduced }) {
+  let isReduced = reduced;
+  const clips = [...root.querySelectorAll('figure.clip[data-clip]')].map((figure) => {
+    const name = figure.dataset.clip;
+    const clip = { figure, name, video: null, onScreen: false, userStarted: false, failed: false };
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'clip__play';
+    button.textContent = 'Play';
+    button.hidden = true;
+    button.setAttribute('aria-label', `Play the ${name.replace(/-/g, ' ')} clip`);
+    figure.append(button);
+    clip.button = button;
+    button.addEventListener('click', () => {
+      clip.userStarted = true;
+      ensureVideo(clip);
+      play(clip);
+    });
+    return clip;
+  });
+
+  function ensureVideo(clip) {
+    if (clip.video || clip.failed) return;
+    const video = document.createElement('video');
+    video.muted = true;
+    video.loop = true;
+    video.playsInline = true;
+    video.preload = 'metadata';
+    video.setAttribute('aria-hidden', 'true');
+    video.poster = clip.figure.dataset.poster || '';
+    for (const [ext, type] of [['webm', 'video/webm'], ['mp4', 'video/mp4']]) {
+      const source = document.createElement('source');
+      source.src = `/images/owl/clips/${clip.name}.${ext}`;
+      source.type = type;
+      video.append(source);
+    }
+    // A missing file leaves the poster in place; no error UI.
+    video.addEventListener('error', () => { clip.failed = true; clip.button.hidden = true; }, true);
+    clip.figure.querySelector('img')?.setAttribute('hidden', '');
+    clip.figure.prepend(video);
+    clip.video = video;
+  }
+
+  async function play(clip) {
+    if (!clip.video || clip.failed) return;
+    try {
+      await clip.video.play();
+      clip.button.hidden = true;
+    } catch {
+      clip.button.hidden = false;
+    }
+  }
+
+  function sync(clip) {
+    if (isReduced && !clip.userStarted) {
+      clip.video?.pause();
+      clip.button.hidden = clip.failed;
+      return;
+    }
+    if (clip.onScreen && !document.hidden) {
+      ensureVideo(clip);
+      play(clip);
+    } else {
+      clip.video?.pause();
+    }
+  }
+
+  const near = 'IntersectionObserver' in window
+    ? new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          const clip = clips.find((c) => c.figure === entry.target);
+          if (!clip) continue;
+          clip.onScreen = entry.isIntersecting;
+          sync(clip);
+        }
+      }, { rootMargin: '100% 0px' })
+    : null;
+  clips.forEach((c) => near?.observe(c.figure));
+  document.addEventListener('visibilitychange', () => clips.forEach(sync));
+
+  return {
+    setReduced(r) {
+      isReduced = r;
+      clips.forEach(sync);
+    },
+  };
+}

@@ -21,4 +21,16 @@ alphabets:
   - { id: cosmic,    name: "Cosmic",    teaser: "The watchword of the protectors",           sample: "GUARD", font_family: "OWL Cosmic",    phrase: "GUARD THE LIGHT", capitals_only: false, digraphs: [] }
   - { id: helix,     name: "Helix",     teaser: "Grown, not written",                        sample: "CHEST", font_family: "OWL Helix",     phrase: "SOMETHING GROWS HERE", capitals_only: false, digraphs: [ { english: "TH", glyph: "\uE000" }, { english: "CH", glyph: "\uE001" }, { english: "ST", glyph: "\uE002" } ] }
   - { id: relic,     name: "Relic",     teaser: "Found in the ruins",                        sample: "RUINS", font_family: "OWL Relic",     phrase: "FOLLOW THE LIGHT DOWN", capitals_only: true,  digraphs: [] }
-faq: []
+faq:
+  - q: "Is it free?"
+    a: "Yes. Scanning in every alphabet, Compose and the Library are free. OWL+ adds Memories and removes the small OWL mark from pictures you share."
+  - q: "Which alphabets can it read?"
+    a: "Seven: Aurebesh, Celestial, Droid, Ancestral, Cosmic, Helix and Relic. It works out which one you are looking at on its own, or you can pick one."
+  - q: "Does it work offline?"
+    a: "Reading a sign happens on your phone and needs no connection. OWL does go online the first time you open it, and now and then after that, to fetch the key that unlocks its model."
+  - q: "What about my photos?"
+    a: "They never leave your phone. OWL does not upload your camera view, your photos or what it reads, and it has no ads and no accounts."
+  - q: "Is there an Android version?"
+    a: "Yes. OWL is made for iPhone and iPad and for Android. Use the buttons below to join either beta."
+  - q: "Why is there a small OWL mark on shared pictures?"
+    a: "Pictures you save or share from the free version carry a small OWL mark with a link to this page, so friends can find the app. OWL+ removes it, and you can choose to keep it."
