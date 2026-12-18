@@ -76,6 +76,28 @@ def check_content(html: str, label: str) -> None:
     check("US prices" in text, f"{label}: prices not labelled US")
 
 
+def check_quality(out: Path, html: str, label: str) -> None:
+    """Accessibility basics and the first-view weight budget."""
+    check(len(re.findall(r"<h1[ >]", html)) == 1, f"{label}: need exactly one h1")
+    levels = [int(m) for m in re.findall(r"<h([1-6])[ >]", html)]
+    for prev, cur in zip(levels, levels[1:]):
+        check(cur <= prev + 1, f"{label}: heading level jumps from h{prev} to h{cur}")
+    for img in re.findall(r"<img\b[^>]*>", html):
+        check(re.search(r"\balt(?:=|\s|>|/)", img) is not None, f"{label}: img without alt: {img[:80]}")
+    for video in re.findall(r"<video\b[^>]*>", html):
+        check("poster" in video, f"{label}: video without poster")
+    # First view: the HTML, stylesheet, script and the hero's font (Cinzel) must stay under 1 MB.
+    total = len(html.encode())
+    for ref in re.findall(r'(?:href|src)="?(/(?:css|js)/[^"\s>]+)', html):
+        f = out / ref.lstrip("/")
+        total += f.stat().st_size if f.exists() else 0
+    total += (out / "fonts/owl/owl-cinzel.woff2").stat().st_size
+    check(total < 1_000_000, f"{label}: first view is {total} bytes (budget 1,000,000)")
+    # Reduce Motion must be handled in CSS.
+    css = "".join(p.read_text() for p in (out / "css").glob("owl-landing*.css"))
+    check("prefers-reduced-motion" in css, f"{label}: no reduced-motion CSS")
+
+
 def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / "beta"
@@ -83,6 +105,7 @@ def main() -> int:
         html = page(out)
         check_common(out, html, "beta")
         check_content(html, "beta")
+        check_quality(out, html, "beta")
         check("Join the iPhone beta" in html, "beta: join button missing")
         check(f"mailto:{SUPPORT}?subject=OWL%20beta" in html, "beta: mailto fallback missing")
         check("Download on the App Store" not in html, "beta: store badge shown in beta mode")
