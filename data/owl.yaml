@@ -1,0 +1,24 @@
+# Copy and settings for the OWL landing page (layouts/apps/owl.html).
+mode: beta            # beta | launch (HUGO_OWL_MODE overrides it, for checks)
+name: "OWL: Other-Worldly Languages"
+tagline: "Point. Read. Feel like you speak every alien language."
+support_email: "xeno@decodewithowl.com"
+links:
+  testflight: ""
+  play_beta: ""
+  app_store: ""
+  google_play: ""
+  smart_banner_id: ""
+prices:
+  - { plan: "Trip Pass", price: "$4.99", note: "7 days of OWL+. Does not renew." }
+  - { plan: "Annual", price: "$14.99 a year", note: "Every trip, all year." }
+  - { plan: "Lifetime", price: "$39.99", note: "Pay once. OWL+ forever." }
+alphabets:
+  - { id: aurebesh,  name: "Aurebesh",  teaser: "Language of trade across the galaxy",      sample: "TRADE", font_family: "OWL Aurebesh",  capitals_only: false, digraphs: [] }
+  - { id: celestial, name: "Celestial", teaser: "What the silent giants wrote",              sample: "GIANT", font_family: "OWL Celestial", capitals_only: false, digraphs: [] }
+  - { id: droid,     name: "Droid",     teaser: "Stamped by machines, for machines",         sample: "BEEP",  font_family: "OWL Droid",     capitals_only: false, digraphs: [] }
+  - { id: ancestral, name: "Ancestral", teaser: "The script of a legendary lost nation",     sample: "ELDER", font_family: "OWL Ancestral", capitals_only: true,  digraphs: [] }
+  - { id: cosmic,    name: "Cosmic",    teaser: "The watchword of the protectors",           sample: "GUARD", font_family: "OWL Cosmic",    capitals_only: false, digraphs: [] }
+  - { id: helix,     name: "Helix",     teaser: "Grown, not written",                        sample: "CHEST", font_family: "OWL Helix",     capitals_only: false, digraphs: [ { english: "TH", glyph: "\uE000" }, { english: "CH", glyph: "\uE001" }, { english: "ST", glyph: "\uE002" } ] }
+  - { id: relic,     name: "Relic",     teaser: "Found in the ruins",                        sample: "RUINS", font_family: "OWL Relic",     capitals_only: true,  digraphs: [] }
+faq: []
