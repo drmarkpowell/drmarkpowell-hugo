@@ -1,0 +1,241 @@
+{{- /* Standalone landing page for OWL. No "define" blocks, so PaperMod's baseof is not used. */ -}}
+{{- $d := hugo.Data.owl -}}
+{{- $mode := os.Getenv "HUGO_OWL_MODE" | default $d.mode -}}
+{{- $css := resources.Get "css/owl-landing.css" | minify | fingerprint -}}
+{{- $js := resources.Get "js/owl/main.mjs" | js.Build (dict "minify" true "format" "esm") | fingerprint -}}
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-mode="{{ $mode }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ $d.name }}</title>
+  <meta name="description" content="{{ .Description }}">
+  <meta name="theme-color" content="#06121E">
+  <link rel="icon" type="image/png" href="/images/owl/owl-icon.png">
+  <link rel="apple-touch-icon" href="/images/owl/owl-icon.png">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{- $og := absURL "images/owl/og.jpg" }}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ $d.name }}">
+  <meta property="og:description" content="{{ .Description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ $og }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $d.name }}">
+  <meta name="twitter:description" content="{{ .Description }}">
+  <meta name="twitter:image" content="{{ $og }}">
+  {{- with $d.links.smart_banner_id }}
+  <meta name="apple-itunes-app" content="app-id={{ . }}">
+  {{- end }}
+  <link rel="preload" href="/fonts/owl/owl-cinzel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+  <script type="module" src="{{ $js.RelPermalink }}"></script>
+</head>
+<body id="top">
+  <script type="application/json" id="owl-alphabets">{{ $d.alphabets | jsonify | safeJS }}</script>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="bar__mark" href="#top"><img src="/images/owl/xeno.svg" alt="" width="28" height="26"><span>OWL</span></a>
+    <nav class="bar__nav" aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#alphabets">Alphabets</a>
+      <a href="#write">Write</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#plus">OWL+</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <details class="bar__menu">
+      <summary>Menu</summary>
+      <nav aria-label="Sections (menu)">
+        <a href="#how">How it works</a>
+        <a href="#alphabets">Alphabets</a>
+        <a href="#write">Write</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#plus">OWL+</a>
+        <a href="#faq">FAQ</a>
+        <a href="/">drmarkpowell.com</a>
+      </nav>
+    </details>
+    <a class="btn btn--primary bar__cta" href="#get">{{ if eq $mode "launch" }}Get OWL{{ else }}Join the beta{{ end }}</a>
+    <a class="bar__site" href="/">drmarkpowell.com</a>
+  </header>
+  <main id="main">
+    <section id="hero" class="hero">
+      <canvas class="hero__stars" data-starfield aria-hidden="true"></canvas>
+      <div class="hero__inner">
+        <p class="pill" data-hero-pill aria-hidden="true">Aurebesh</p>
+        <div class="sign glass" data-hero-sign aria-hidden="true">
+          <span class="sign__english">{{ (index $d.alphabets 0).phrase }}</span>
+        </div>
+        <p class="sr-only">A sign in an invented alphabet turns into English: {{ (index $d.alphabets 0).phrase }}.</p>
+        <h1>{{ $d.name }}</h1>
+        <p class="lede">{{ $d.tagline }}</p>
+        {{ partial "owl/cta.html" . }}
+      </div>
+    </section>
+    <section id="app" class="section">
+      <div class="split reveal-on-scroll">
+        <div>
+          <p class="eyebrow">See it in the app</p>
+          <h2>Point. Read.</h2>
+          <p class="lede">Aim your camera at a sign in an alien alphabet. Glass tiles light up over each letter and the English appears, live, on the sign itself.</p>
+        </div>
+        <div class="phones">
+          <figure class="clip phone" data-clip="scan-reveal" data-poster="/images/owl/posters/scan-reveal.jpg">
+          <img src="/images/owl/posters/scan-reveal.jpg" alt="OWL's live camera over a sign, with glass tiles showing the English reading" width="360" height="780" loading="lazy">
+        </figure>
+          <figure class="clip phone" data-clip="photo-scan" data-poster="/images/owl/posters/photo-scan.jpg">
+          <img src="/images/owl/posters/photo-scan.jpg" alt="OWL reading a photo of a sign, with the English shown on each letter" width="360" height="780" loading="lazy">
+        </figure>
+        </div>
+      </div>
+    </section>
+    <section id="how" class="section">
+      <p class="eyebrow">How it works</p>
+      <h2 class="reveal-on-scroll">Three steps to speaking alien</h2>
+      <ol class="steps">
+        <li class="glass reveal-on-scroll"><span class="steps__n">1</span><h3>Point</h3><p>Open the camera, or pick a photo. OWL finds the alphabet by itself.</p></li>
+        <li class="glass reveal-on-scroll"><span class="steps__n">2</span><h3>Read</h3><p>Every letter lights up and turns into English, in real time, with a zoom for far-away signs.</p></li>
+        <li class="glass reveal-on-scroll"><span class="steps__n">3</span><h3>Share</h3><p>Save the scan, write your own message in alien, and send it to a friend.</p></li>
+      </ol>
+    </section>
+    <section id="alphabets" class="section">
+      <div class="split reveal-on-scroll">
+        <div>
+          <p class="eyebrow">Seven alphabets, one camera</p>
+          <h2>Every script has a story</h2>
+          <p class="lede">OWL works out the alphabet by itself, or you can pick one. The Library inside tells where each came from, and shows every glyph.</p>
+        </div>
+        <figure class="clip phone" data-clip="alphabet-menu" data-poster="/images/owl/posters/alphabet-menu.jpg">
+          <img src="/images/owl/posters/alphabet-menu.jpg" alt="OWL's alphabet menu listing Autodetect and the seven alphabets" width="360" height="780" loading="lazy">
+        </figure>
+      </div>
+      <div class="cards">
+        {{ range $d.alphabets }}
+        <article class="card glass reveal-on-scroll" style="--glyph-font: &quot;{{ .font_family }}&quot;;">
+          <p class="card__glyphs" aria-hidden="true">{{ if .digraphs }}{{ range .digraphs }}{{ .glyph }}{{ end }}{{ else }}{{ .sample }}{{ end }}</p>
+          <h3>{{ .name }}</h3>
+          <p>{{ .teaser }}</p>
+        </article>
+        {{ end }}
+      </div>
+    </section>
+    <section id="write" class="section">
+      <div class="split reveal-on-scroll">
+        <div>
+          <p class="eyebrow">Write in alien</p>
+          <h2>Type your name. See it in any alphabet.</h2>
+          <p class="lede">A taste of Compose: write a message in any of the seven alphabets and put it on a photo.</p>
+          <div class="writer glass" data-writer>
+            <label for="writer-input" class="sr-only">Your text</label>
+            <input id="writer-input" class="writer__input" type="text" maxlength="120" value="YOUR NAME" autocomplete="off" autocapitalize="characters" spellcheck="false" data-writer-input>
+            <div class="writer__picker" role="group" aria-label="Alphabet" data-writer-picker></div>
+            <p class="writer__out" data-writer-out aria-hidden="true"></p>
+            <p class="sr-only" aria-live="polite" data-writer-label></p>
+          </div>
+        </div>
+        <figure class="clip phone" data-clip="compose-typing" data-poster="/images/owl/posters/compose-typing.jpg">
+          <img src="/images/owl/posters/compose-typing.jpg" alt="OWL's Compose screen with alien text typed over a coloured background" width="360" height="780" loading="lazy">
+        </figure>
+      </div>
+    </section>
+    <section id="library" class="section">
+      <p class="eyebrow">More inside</p>
+      <h2 class="reveal-on-scroll">Learn it. Keep it.</h2>
+      <div class="duo">
+        <div class="reveal-on-scroll">
+          <figure class="clip phone" data-clip="library-scene" data-poster="/images/owl/posters/library-scene.jpg">
+          <img src="/images/owl/posters/library-scene.jpg" alt="A moving scene card in OWL's Library" width="360" height="780" loading="lazy">
+        </figure>
+          <h3>Library</h3>
+          <p>One moving scene for each alphabet, with its glyph chart and origin story.</p>
+        </div>
+        <div class="reveal-on-scroll">
+          <figure class="clip phone" data-clip="memories-day" data-poster="/images/owl/posters/memories-day.jpg">
+          <img src="/images/owl/posters/memories-day.jpg" alt="A day of kept scans in OWL's Memories" width="360" height="780" loading="lazy">
+        </figure>
+          <h3>Memories <span class="tag">OWL+</span></h3>
+          <p>Keep the scans you love by day, with a note and the place. On iPhone and iPad they sync through your own iCloud; on Android they stay on your phone.</p>
+        </div>
+      </div>
+    </section>
+    <section id="privacy" class="section">
+      <div class="privacy glass reveal-on-scroll">
+        <p class="eyebrow">Privacy</p>
+        <h2>OWL reads your photos on your phone.</h2>
+        <ul class="facts">
+          <li><strong>It reads on your device.</strong> OWL does not upload your camera view, your photos or what it reads.</li>
+          <li><strong>No ads, no accounts.</strong> Nothing about you is sold.</li>
+          <li><strong>A few things use the internet</strong>, and the policy names every one: the key that unlocks the model, purchases, and optional Memories features.</li>
+        </ul>
+        <p><a href="/apps/owl/privacy">Read the Privacy Policy</a> &middot; <a href="/apps/owl/terms">Terms of Use</a></p>
+      </div>
+    </section>
+    <section id="plus" class="section">
+      <p class="eyebrow">Free and OWL+</p>
+      <h2 class="reveal-on-scroll">Scanning is free. Always.</h2>
+      <div class="plans">
+        <div class="glass reveal-on-scroll">
+          <h3>Free</h3>
+          <ul>
+            <li>Scan with every alphabet, no limits</li>
+            <li>Compose and the Library</li>
+            <li>Save and share pictures with a small OWL mark</li>
+          </ul>
+        </div>
+        <div class="glass reveal-on-scroll">
+          <h3>OWL+</h3>
+          <ul>
+            <li>Memories: keep scans by day, with notes and places</li>
+            <li>iCloud sync on iPhone and iPad (Android keeps memories on the phone)</li>
+            <li>No OWL mark on what you share</li>
+          </ul>
+          <table class="prices">
+            <caption class="sr-only">OWL+ prices (US prices)</caption>
+            {{ range $d.prices }}<tr><th scope="row">{{ .plan }}</th><td>{{ .price }}</td><td>{{ .note }}</td></tr>{{ end }}
+          </table>
+          <p class="fine">US prices. The app shows the price for your store.</p>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="section">
+      <p class="eyebrow">Questions</p>
+      <h2 class="reveal-on-scroll">Good to know</h2>
+      <div class="faq">
+        {{ range $d.faq }}
+        <details class="glass reveal-on-scroll"><summary>{{ .q }}</summary><p>{{ .a }}</p></details>
+        {{ end }}
+      </div>
+    </section>
+    <section id="get" class="section">
+      <div class="get glass reveal-on-scroll">
+        <h2>{{ if eq $mode "launch" }}Get OWL{{ else }}Be one of the first to read the stars{{ end }}</h2>
+        <p class="lede">{{ if eq $mode "launch" }}Free on iPhone, iPad and Android.{{ else }}OWL is in beta now. Join and tell us the one sign it got wrong.{{ end }}</p>
+        {{ partial "owl/cta.html" . }}
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <nav aria-label="Legal">
+      <a href="/apps/owl/privacy">Privacy Policy</a>
+      <a href="/apps/owl/terms">Terms of Use</a>
+      <a href="mailto:{{ $d.support_email }}">Support</a>
+    </nav>
+    <p>OWL is an independent app, not affiliated with or endorsed by any entertainment franchise.</p>
+    <p>Made by Mark Powell</p>
+    <details class="credits" id="credits">
+      <summary>Fonts and credits</summary>
+      <ul>
+        <li>Celestial font, copyright Dmitriy Sychiov 2022, SIL Open Font License 1.1.</li>
+        <li>Cinzel font, copyright 2020 The Cinzel Project Authors, SIL Open Font License 1.1.</li>
+        <li>Helix font, copyright (c) 2020 Steven Lewis, SIL Open Font License 1.1.</li>
+        <li>Aurebesh and Droid fonts: CC0 public domain (AurekFonts, Vamplify).</li>
+        <li>Ancestral, Cosmic and Relic fonts: copyright 2026 Mark Powell.</li>
+      </ul>
+      <p>The SIL Open Font License 1.1 is at <a href="https://openfontlicense.org" rel="noopener">openfontlicense.org</a>.</p>
+    </details>
+  </footer>
+</body>
+</html>

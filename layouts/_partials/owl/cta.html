@@ -1,0 +1,13 @@
+{{- /* Get-OWL buttons. Beta mode: join links (mailto fallback when a link is empty). Launch mode: store badges. */ -}}
+{{- $d := hugo.Data.owl -}}
+{{- $mode := os.Getenv "HUGO_OWL_MODE" | default $d.mode -}}
+{{- $mail := printf "mailto:%s?subject=OWL%%20beta" $d.support_email -}}
+<div class="cta" data-mode="{{ $mode }}">
+{{- if eq $mode "launch" }}
+  <a class="cta__badge" href="{{ $d.links.app_store | default $mail }}"><img src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="Download on the App Store" width="150" height="50"></a>
+  <a class="btn cta__play" href="{{ $d.links.google_play | default $mail }}">Get it on Google Play</a>
+{{- else }}
+  <a class="btn btn--primary" href="{{ $d.links.testflight | default $mail }}">Join the iPhone beta</a>
+  <a class="btn" href="{{ $d.links.play_beta | default $mail }}">Join the Android beta</a>
+{{- end }}
+</div>
