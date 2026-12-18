@@ -105,9 +105,7 @@ OWL is not directed to children under 13, and I do not knowingly collect persona
 
 ## Affiliation
 
-OWL is an independent app. It is not affiliated with or endorsed by any entertainment franchise.
-
-Aurebesh is a trademark of Lucasfilm Ltd. and its affiliates. This app is not affiliated with, endorsed by, or sponsored by Lucasfilm Ltd. or the Walt Disney Company.
+OWL is an independent app. It is not affiliated with, endorsed by or sponsored by any entertainment franchise, studio or theme park. All alphabets in OWL are drawn with original fonts.
 
 ## Changes
 
@@ -119,6 +117,7 @@ Email [xeno@decodewithowl.com](mailto:xeno@decodewithowl.com).
 
 ---
 
+- December 18, 2026: replaced the trademark notice in Affiliation with a general statement of independence.
 - December 14, 2026: added a trademark notice to Affiliation.
 - December 10, 2026: added OWL for Android, Memories, location, maps, device checks and purchase details.
 - December 30, 2024: first published.
