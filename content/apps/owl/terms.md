@@ -1,7 +1,6 @@
 ---
     title: "OWL for Android Terms of Use"
     hiddenInHomeList: true
-    draft: true
 ---
 
 These terms apply to OWL for Android, an app by Mark Powell ("I", "me"). By using OWL, you agree to them. If you do not agree, do not use the app.
