@@ -178,3 +178,4 @@ html.js .sign__english { display: none; }
 .get h2, .get .lede { margin: 0; }
 
 .clip img[hidden] { display: none; }
+.writer__input { text-transform: uppercase; }
