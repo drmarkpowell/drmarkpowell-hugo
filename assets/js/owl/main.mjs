@@ -6,6 +6,7 @@ import { startHero } from './hero.mjs';
 import { observeSections } from './scroll.mjs';
 import { setupWriter } from './writer.mjs';
 import { setupMedia } from './media.mjs';
+import { setupMenu } from './menu.mjs';
 
 const root = document.documentElement;
 root.classList.remove('no-js');
@@ -23,6 +24,8 @@ if (canvas) controllers.push(startStarfield(canvas, { reduced: motion.matches() 
 
 const hero = document.getElementById('hero');
 if (hero) controllers.push(startHero(hero, { reduced: motion.matches(), alphabets }));
+
+setupMenu(document);
 
 const writer = document.querySelector('[data-writer]');
 if (writer) setupWriter(writer, alphabets);

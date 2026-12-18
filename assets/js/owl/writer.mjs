@@ -27,18 +27,16 @@ export function setupWriter(root, alphabets) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'chip';
-    button.setAttribute('role', 'radio');
     button.textContent = alphabet.name;
     button.addEventListener('click', () => {
       current = alphabet;
-      buttons.forEach((b, a) => b.setAttribute('aria-checked', String(a === alphabet)));
+      buttons.forEach((b, a) => b.setAttribute('aria-pressed', String(a === alphabet)));
       render();
     });
     buttons.set(alphabet, button);
     picker.append(button);
   }
-  buttons.get(current)?.setAttribute('aria-checked', 'true');
-  buttons.forEach((b, a) => b.setAttribute('aria-checked', String(a === current)));
+  buttons.forEach((b, a) => b.setAttribute('aria-pressed', String(a === current)));
   // Capitals only: several alphabets (Celestial, for one) have no lowercase glyphs and would fall back to Latin.
   input.addEventListener('input', () => {
     const upper = input.value.toUpperCase();

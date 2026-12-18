@@ -88,7 +88,7 @@ html.js:not(.reduced) .reveal-on-scroll:not(.is-visible) { opacity: 0; transform
 .cta { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; align-items: center; }
 .cta__badge img { height: 3rem; width: auto; }
 
-.sign { min-height: calc(1.45em + 2.2rem); position: relative; overflow: hidden; display: flex; flex-wrap: wrap; gap: 0.5em 1.1em; justify-content: center; padding: 1.1rem 1.5rem; font-size: clamp(1.5rem, 6.2vw, 3.2rem); max-width: 100%; transition: opacity 0.6s; }
+.sign { min-height: calc(1.45em + 2.2rem); position: relative; overflow: hidden; display: flex; flex-wrap: wrap; gap: 0.5em 1.1em; justify-content: center; padding: 1.1rem 1rem; font-size: clamp(1.15rem, 5.6vw, 3.2rem); max-width: 100%; transition: opacity 0.6s; }
 .sign.is-leaving { opacity: 0; }
 .sign__english { font: 700 1em/1.2 var(--display); letter-spacing: 0.06em; color: var(--text); }
 html.js .sign__english { display: none; }
@@ -156,7 +156,7 @@ html.js .sign__english { display: none; }
 .writer__input { width: 100%; min-height: 3rem; padding: 0.6rem 1rem; border-radius: 10px; border: 1px solid var(--rim); background: rgba(0, 0, 0, 0.35); color: var(--text); font: 1.1rem var(--body); }
 .writer__picker { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .chip { min-height: 2.4rem; padding: 0.3rem 0.9rem; border-radius: 999px; border: 1px solid rgba(125, 249, 255, 0.35); background: transparent; color: var(--muted); font: 600 0.9rem var(--body); cursor: pointer; }
-.chip[aria-checked="true"] { background: rgba(125, 249, 255, 0.15); color: var(--cyan); border-color: var(--cyan); }
+.chip[aria-pressed="true"] { background: rgba(125, 249, 255, 0.15); color: var(--cyan); border-color: var(--cyan); }
 .writer__out { margin: 0; min-height: 4.5rem; padding: 1rem; border-radius: 10px; background: rgba(0, 0, 0, 0.35); font-size: clamp(1.6rem, 5vw, 2.6rem); line-height: 1.25; color: var(--cyan); overflow-wrap: anywhere; word-break: break-word; max-width: 100%; }
 
 .privacy { padding: clamp(1.5rem, 5vw, 3rem); }
@@ -182,3 +182,6 @@ html.js .sign__english { display: none; }
 
 .phones { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; justify-items: center; }
 .phones .phone { width: min(15rem, 100%, calc(70svh * 9 / 19.5)); }
+
+/* Without JavaScript the name box cannot work, so it is left out. */
+html.no-js [data-writer] { display: none; }

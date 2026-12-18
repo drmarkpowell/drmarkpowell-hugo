@@ -44,8 +44,11 @@ export function setupMedia(root, { reduced }) {
       source.type = type;
       video.append(source);
     }
-    // A missing file leaves the poster in place; no error UI.
-    video.addEventListener('error', () => { clip.failed = true; clip.button.hidden = true; }, true);
+    // A missing file leaves the poster in place; no error UI. An error on the first source only means the browser
+    // moves on to the next one (WebM, then MP4), so only the last source, or the video itself, marks the clip failed.
+    const fail = () => { clip.failed = true; clip.button.hidden = true; };
+    video.addEventListener('error', fail);
+    video.lastElementChild?.addEventListener('error', fail);
     clip.figure.querySelector('img')?.setAttribute('hidden', '');
     clip.figure.prepend(video);
     clip.video = video;
