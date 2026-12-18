@@ -12,7 +12,7 @@ export function setupMedia(root, { reduced }) {
   let isReduced = reduced;
   const clips = [...root.querySelectorAll('figure.clip[data-clip]')].map((figure) => {
     const name = figure.dataset.clip;
-    const clip = { figure, name, video: null, onScreen: false, userStarted: false, failed: false };
+    const clip = { figure, name, video: null, onScreen: false, userStarted: false, failed: false, wanted: false };
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'clip__play';
@@ -48,6 +48,10 @@ export function setupMedia(root, { reduced }) {
     // moves on to the next one (WebM, then MP4), so only the last source, or the video itself, marks the clip failed.
     const fail = () => { clip.failed = true; clip.button.hidden = true; };
     video.addEventListener('error', fail);
+    // The browser can pause a clip by itself (power saving, a decode hiccup). If it should be playing, try once more;
+    // if the browser refuses, the Play button appears so the visitor is never left with a frozen picture.
+    video.addEventListener('pause', () => { if (clip.wanted && !video.ended) play(clip); });
+    video.addEventListener('ended', () => { if (clip.wanted) { video.currentTime = 0; play(clip); } });
     video.lastElementChild?.addEventListener('error', fail);
     clip.figure.querySelector('img')?.setAttribute('hidden', '');
     clip.figure.prepend(video);
@@ -66,14 +70,17 @@ export function setupMedia(root, { reduced }) {
 
   function sync(clip) {
     if (isReduced && !clip.userStarted) {
+      clip.wanted = false;
       clip.video?.pause();
       clip.button.hidden = clip.failed;
       return;
     }
     if (clip.onScreen && !document.hidden) {
+      clip.wanted = true;
       ensureVideo(clip);
       play(clip);
     } else {
+      clip.wanted = false;
       clip.video?.pause();
     }
   }
