@@ -17,10 +17,23 @@
   <script type="module" src="{{ $js.RelPermalink }}"></script>
 </head>
 <body id="top">
+  <script type="application/json" id="owl-alphabets">{{ $d.alphabets | jsonify | safeJS }}</script>
   <a class="skip" href="#main">Skip to content</a>
   <header class="bar"></header>
   <main id="main">
-    <section id="hero" class="section hero"></section>
+    <section id="hero" class="hero">
+      <canvas class="hero__stars" data-starfield aria-hidden="true"></canvas>
+      <div class="hero__inner">
+        <p class="pill" data-hero-pill aria-hidden="true">Aurebesh</p>
+        <div class="sign glass" data-hero-sign aria-hidden="true">
+          <span class="sign__english">{{ (index $d.alphabets 0).phrase }}</span>
+        </div>
+        <p class="sr-only">A sign in an invented alphabet turns into English: {{ (index $d.alphabets 0).phrase }}.</p>
+        <h1>{{ $d.name }}</h1>
+        <p class="lede">{{ $d.tagline }}</p>
+        {{ partial "owl/cta.html" . }}
+      </div>
+    </section>
     <section id="app" class="section"></section>
     <section id="how" class="section"></section>
     <section id="alphabets" class="section"></section>

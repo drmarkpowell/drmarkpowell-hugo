@@ -14,11 +14,11 @@ prices:
   - { plan: "Annual", price: "$14.99 a year", note: "Every trip, all year." }
   - { plan: "Lifetime", price: "$39.99", note: "Pay once. OWL+ forever." }
 alphabets:
-  - { id: aurebesh,  name: "Aurebesh",  teaser: "Language of trade across the galaxy",      sample: "TRADE", font_family: "OWL Aurebesh",  capitals_only: false, digraphs: [] }
-  - { id: celestial, name: "Celestial", teaser: "What the silent giants wrote",              sample: "GIANT", font_family: "OWL Celestial", capitals_only: false, digraphs: [] }
-  - { id: droid,     name: "Droid",     teaser: "Stamped by machines, for machines",         sample: "BEEP",  font_family: "OWL Droid",     capitals_only: false, digraphs: [] }
-  - { id: ancestral, name: "Ancestral", teaser: "The script of a legendary lost nation",     sample: "ELDER", font_family: "OWL Ancestral", capitals_only: true,  digraphs: [] }
-  - { id: cosmic,    name: "Cosmic",    teaser: "The watchword of the protectors",           sample: "GUARD", font_family: "OWL Cosmic",    capitals_only: false, digraphs: [] }
-  - { id: helix,     name: "Helix",     teaser: "Grown, not written",                        sample: "CHEST", font_family: "OWL Helix",     capitals_only: false, digraphs: [ { english: "TH", glyph: "\uE000" }, { english: "CH", glyph: "\uE001" }, { english: "ST", glyph: "\uE002" } ] }
-  - { id: relic,     name: "Relic",     teaser: "Found in the ruins",                        sample: "RUINS", font_family: "OWL Relic",     capitals_only: true,  digraphs: [] }
+  - { id: aurebesh,  name: "Aurebesh",  teaser: "Language of trade across the galaxy",      sample: "TRADE", font_family: "OWL Aurebesh",  phrase: "WELCOME, TRAVELER", capitals_only: false, digraphs: [] }
+  - { id: celestial, name: "Celestial", teaser: "What the silent giants wrote",              sample: "GIANT", font_family: "OWL Celestial", phrase: "THE GIANTS ARE SLEEPING", capitals_only: false, digraphs: [] }
+  - { id: droid,     name: "Droid",     teaser: "Stamped by machines, for machines",         sample: "BEEP",  font_family: "OWL Droid",     phrase: "DOCKING BAY OPEN", capitals_only: false, digraphs: [] }
+  - { id: ancestral, name: "Ancestral", teaser: "The script of a legendary lost nation",     sample: "ELDER", font_family: "OWL Ancestral", phrase: "HONOR THE ELDERS", capitals_only: true,  digraphs: [] }
+  - { id: cosmic,    name: "Cosmic",    teaser: "The watchword of the protectors",           sample: "GUARD", font_family: "OWL Cosmic",    phrase: "GUARD THE LIGHT", capitals_only: false, digraphs: [] }
+  - { id: helix,     name: "Helix",     teaser: "Grown, not written",                        sample: "CHEST", font_family: "OWL Helix",     phrase: "SOMETHING GROWS HERE", capitals_only: false, digraphs: [ { english: "TH", glyph: "\uE000" }, { english: "CH", glyph: "\uE001" }, { english: "ST", glyph: "\uE002" } ] }
+  - { id: relic,     name: "Relic",     teaser: "Found in the ruins",                        sample: "RUINS", font_family: "OWL Relic",     phrase: "FOLLOW THE LIGHT DOWN", capitals_only: true,  digraphs: [] }
 faq: []

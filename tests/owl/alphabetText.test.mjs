@@ -37,3 +37,18 @@ test('truncation never splits a surrogate pair', () => {
 test('control characters become spaces', () => {
   assert.equal(displayText(PLAIN, 'a\nb\tc'), 'a b c');
 });
+
+import { glyphUnits } from '../../assets/js/owl/lib/alphabetText.mjs';
+test('glyph units keep helix pairs together', () => {
+  assert.deepEqual(glyphUnits(HELIX, 'This'), [
+    { english: 'TH', glyph: '\uE000' },
+    { english: 'I', glyph: 'I' },
+    { english: 'S', glyph: 'S' },
+  ]);
+});
+test('glyph units give the English capital for plain alphabets', () => {
+  assert.deepEqual(glyphUnits(PLAIN, 'hi'), [
+    { english: 'H', glyph: 'h' },
+    { english: 'I', glyph: 'i' },
+  ]);
+});
