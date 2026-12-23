@@ -198,7 +198,8 @@ html.js .sign__english { display: none; }
 .phones .phone { width: min(15rem, 100%, calc(70svh * 9 / 19.5)); }
 @media (max-width: 29.99rem) { .phones { grid-template-columns: 1fr; gap: 2rem; } }
 /* The Android frame: squarer corners and a punch-hole camera over the clip's own status bar. */
-.phone--android, .phones .phone--android { aspect-ratio: 9 / 20; border-radius: 1.5rem; }
+/* content-box: the 9:20 opening matches the clip exactly, so nothing is cropped off its sides. */
+.phone--android, .phones .phone--android { box-sizing: content-box; width: calc(min(15rem, 100%, 70svh * 9 / 19.5) - 16px); aspect-ratio: 9 / 20; border-radius: 1.5rem; }
 .phone--android::after { content: ""; position: absolute; z-index: 1; top: 0.45rem; left: 50%; width: 0.6rem; height: 0.6rem; translate: -50% 0; border-radius: 50%; background: #05080c; box-shadow: 0 0 0 1px #1b2a38; }
 
 /* Without JavaScript the name box cannot work, so it is left out. */
