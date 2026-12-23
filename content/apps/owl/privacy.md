@@ -10,7 +10,8 @@ This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by M
 
 - OWL reads signs on your device. It does not upload your camera view, your photos or what it reads to me.
 - OWL has no ads and no accounts, and I do not sell your information.
-- OWL does use the internet for some things. It asks my server for the key that unlocks its model, it uses RevenueCat for purchases, and Memories can use your location, a map service and, on iPhone and iPad, iCloud.
+- Translation on Android happens on your phone. Google's translation software sends Google diagnostic information about its use, but not the text that it translates.
+- OWL does use the internet for some things. It asks my server for the key that unlocks its model, it downloads translation languages on Android, it uses RevenueCat for purchases, and Memories can use your location, a map service and, on iPhone and iPad, iCloud.
 
 ## Camera and photos
 
@@ -21,6 +22,14 @@ This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by M
 **Today's captures.** When you capture a scan, OWL stores the picture, including copies without the glyphs drawn on it, and what it read. These stay on your device and are not backed up. OWL's day ends at 4 AM. OWL removes the previous day's captures the next time it runs after that.
 
 **Saving and sharing.** A picture leaves OWL only when you save or share it. Saved and shared pictures do not carry your location. Pictures from the free version carry an OWL watermark with a link to the OWL web page. On iPhone and iPad, OWL asks for permission to add pictures to your photo library.
+
+## Translation (Android)
+
+OWL for Android can translate what it reads into another language. It uses Google's [ML Kit](https://developers.google.com/ml-kit) translation software, which translates on your phone. The text, your pictures and your scans are not sent to Google or to me to be translated.
+
+The first time that you translate, OWL asks before it downloads a language from Google. If you choose another language later, OWL downloads it when it is needed. You can delete downloaded languages in OWL's Settings, and you can set translation to Off there.
+
+The ML Kit software sends Google information for diagnostics and usage analytics: details of your device and Android version, the app's name and version, identifiers for the installation, performance figures, how the software is set up, the size of the text going in and coming out, events such as a language download, error codes, and the languages that you translate from and to. It also uses Google's Firebase services to get its own settings and to identify the installation. The information is encrypted in transit. Google says that ML Kit does not pass it to other companies. See Google's [ML Kit data disclosure](https://developers.google.com/ml-kit/android-data-disclosure), [Firebase data disclosure](https://firebase.google.com/docs/android/play-data-disclosure) and [privacy policy](https://policies.google.com/privacy).
 
 ## Memories
 
@@ -75,7 +84,7 @@ I do not sell your information or share it for advertising. OWL has no analytics
 
 | Service | Used for |
 |---|---|
-| Apple or Google | Payment, device checks, place names, maps, iCloud sync (Apple) |
+| Apple or Google | Payment, device checks, place names, maps, iCloud sync (Apple), translation languages and diagnostics (Google) |
 | RevenueCat | Purchases |
 | Cloudflare | Hosting my key server |
 
@@ -91,6 +100,7 @@ OWL connects to my server and to RevenueCat with HTTPS. On your device, your OWL
 - **Memories:** until you delete them. Removing the app or clearing its data deletes the copy on that device. On iPhone and iPad, the iCloud copy stays until you delete the memories in OWL or delete OWL's data in your iCloud settings.
 - **Files you exported, saved or shared:** until you delete them. I cannot delete copies that you gave to others.
 - **Key server:** the Android request count for up to two days. The iPhone and iPad attestation records are kept until I delete them.
+- **Translation:** downloaded languages stay on your phone until you delete them or remove OWL. Google keeps the diagnostic information under its own policy.
 - **Purchase records:** kept by RevenueCat, Apple and Google. Email me to ask me to delete your RevenueCat record. Include the order number from your receipt so that I can find it. Apple and Google keep their own records under their own policies.
 
 Removing OWL does not cancel a subscription. Cancel it in Google Play or in your Apple account settings.
@@ -117,6 +127,7 @@ Email [xeno@decodewithowl.com](mailto:xeno@decodewithowl.com).
 
 ---
 
+- December 22, 2026: added translation on Android and the information that Google's translation software sends to Google.
 - December 18, 2026: replaced the trademark notice in Affiliation with a general statement of independence.
 - December 14, 2026: added a trademark notice to Affiliation.
 - December 10, 2026: added OWL for Android, Memories, location, maps, device checks and purchase details.
