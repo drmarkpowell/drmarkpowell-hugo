@@ -121,6 +121,22 @@ OWL connects to my server and to RevenueCat with HTTPS. On your device, your OWL
 
 Removing OWL does not cancel a subscription. Cancel it in Google Play or in your Apple Account settings.
 
+## Delete your data
+
+This section is how to ask for your data to be deleted from OWL (OWL: Other-Worldly Languages), made by Mark Powell. OWL has no accounts.
+
+**On your device.** Delete scans, moments or days in Memories, or remove OWL or clear its data. Delete exported, saved and shared files where you put them. On iPhone and iPad, also delete the iCloud copy as described above.
+
+**Purchase record (RevenueCat).**
+
+1. Email [xeno@decodewithowl.com](mailto:xeno@decodewithowl.com?subject=OWL%20data%20deletion) with the subject "OWL data deletion".
+2. Include the order number from your Google Play or Apple receipt, so that I can find your record.
+3. I delete your RevenueCat record and reply to tell you.
+
+The record is linked to a random ID, not to your name or email address, so without an order number I may not be able to find it.
+
+**What is kept.** Google, Apple and RevenueCat may keep records that the law or their own policies require. The key server's Android request counts delete themselves within two days.
+
 ## Your rights
 
 Depending on where you live, including the European Union, the United Kingdom and California, you can ask to see, correct or delete personal information about you, or object to how it is used. Email me. I may not be able to find records that are not linked to anything that identifies you. You can also complain to your local data protection authority.
@@ -143,7 +159,7 @@ Email [xeno@decodewithowl.com](mailto:xeno@decodewithowl.com).
 
 ---
 
-- December 23, 2026: added translation on iPhone and iPad, the OWL keyboard, sharing a day, copying text, places from added photos and for trip titles, opening a place in a maps app, and the accuracy needed to record a place on iPhone and iPad.
+- December 23, 2026: added translation on iPhone and iPad, the OWL keyboard, sharing a day, copying text, places from added photos and for trip titles, how to ask to delete your data, opening a place in a maps app, and the accuracy needed to record a place on iPhone and iPad.
 - December 22, 2026: added translation on Android and the information that Google's translation software sends to Google.
 - December 18, 2026: replaced the trademark notice in Affiliation with a general statement of independence.
 - December 14, 2026: added a trademark notice to Affiliation.
