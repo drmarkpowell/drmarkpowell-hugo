@@ -97,6 +97,14 @@ def png_or_jpeg_size(path: Path) -> tuple[int, int] | None:
     return None
 
 
+def check_privacy(out: Path, html: str, label: str) -> None:
+    """The page advertises translation on both platforms, so the policy and the summary must cover both."""
+    policy = (out / "apps/owl/privacy/index.html").read_text(encoding="utf-8")
+    for platform in ("Translation on Android", "Translation on iPhone and iPad"):
+        check(platform in policy, f"{label}: privacy policy does not cover '{platform}'")
+    check("translation languages on Android" not in html, f"{label}: page says only Android downloads languages")
+
+
 def beta_links() -> dict[str, str]:
     """The TestFlight and Play beta addresses in data/owl.yaml (empty when not set)."""
     data = (ROOT / "data/owl.yaml").read_text(encoding="utf-8")
@@ -157,6 +165,7 @@ def main() -> int:
         check_content(html, "beta")
         check_quality(out, html, "beta")
         check_media(out, html, "beta")
+        check_privacy(out, html, "beta")
         check("Join the iPhone beta" in html, "beta: join button missing")
         for name, url in beta_links().items():
             if url:

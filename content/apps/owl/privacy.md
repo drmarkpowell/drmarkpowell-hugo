@@ -10,8 +10,9 @@ This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by M
 
 - OWL reads signs on your device. It does not upload your camera view, your photos or what it reads to me.
 - OWL has no ads and no accounts, and I do not sell your information.
+- Translation on iPhone and iPad happens on your device, with Apple's translation.
 - Translation on Android happens on your phone. Google's translation software sends Google diagnostic information about its use, but not the text that it translates.
-- OWL does use the internet for some things. It asks my server for the key that unlocks its model, it downloads translation languages on Android, it uses RevenueCat for purchases, and Memories can use your location, a map service and, on iPhone and iPad, iCloud.
+- OWL does use the internet for some things. It asks my server for the key that unlocks its model, it downloads translation languages, it uses RevenueCat for purchases, and Memories can use your location, a map service and, on iPhone and iPad, iCloud.
 
 ## Camera and photos
 
@@ -22,6 +23,10 @@ This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by M
 **Today's captures.** When you capture a scan, OWL stores the picture, including copies without the glyphs drawn on it, and what it read. These stay on your device and are not backed up. OWL's day ends at 4 AM. OWL removes the previous day's captures the next time it runs after that.
 
 **Saving and sharing.** A picture leaves OWL only when you save or share it. Saved and shared pictures do not carry your location. Pictures from the free version carry an OWL watermark with a link to the OWL web page. On iPhone and iPad, OWL asks for permission to add pictures to your photo library.
+
+## Translation (iPhone and iPad)
+
+OWL for iPhone and iPad can translate what it reads into another language. It uses Apple's translation software, which translates on your device. The text, your pictures and your scans are not sent to me to be translated. Before the first use of a language, OWL asks, and your device then downloads that language from Apple. [Apple's privacy policy](https://www.apple.com/legal/privacy/) applies to that download.
 
 ## Translation (Android)
 
@@ -84,7 +89,7 @@ I do not sell your information or share it for advertising. OWL has no analytics
 
 | Service | Used for |
 |---|---|
-| Apple or Google | Payment, device checks, place names, maps, iCloud sync (Apple), translation languages and diagnostics (Google) |
+| Apple or Google | Payment, device checks, place names, maps, iCloud sync (Apple), translation languages, translation diagnostics (Google) |
 | RevenueCat | Purchases |
 | Cloudflare | Hosting my key server |
 
@@ -127,6 +132,7 @@ Email [xeno@decodewithowl.com](mailto:xeno@decodewithowl.com).
 
 ---
 
+- December 23, 2026: added translation on iPhone and iPad.
 - December 22, 2026: added translation on Android and the information that Google's translation software sends to Google.
 - December 18, 2026: replaced the trademark notice in Affiliation with a general statement of independence.
 - December 14, 2026: added a trademark notice to Affiliation.
