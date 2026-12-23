@@ -127,7 +127,8 @@ html.js .sign__english { display: none; }
 .bar__menu nav { position: absolute; right: 0; top: 2.6rem; display: grid; gap: 0.2rem; min-width: 12rem; padding: 0.6rem; background: var(--fill); border: 1px solid var(--rim); border-radius: 12px; }
 .bar__menu nav a { padding: 0.45rem 0.6rem; text-decoration: none; color: var(--text); border-radius: 8px; }
 .bar__menu nav a:hover { background: rgba(125, 249, 255, 0.12); }
-@media (min-width: 62rem) {
+.bar__nav a { white-space: nowrap; }
+@media (min-width: 70rem) {
   .bar__nav { display: flex; }
   .bar__menu { display: none; }
   .bar__cta { margin-left: 0; }
@@ -137,10 +138,13 @@ html.js .sign__english { display: none; }
 /* ---- Content sections ---- */
 .split { display: grid; gap: 2.5rem; align-items: center; }
 @media (min-width: 52rem) { .split { grid-template-columns: 1.1fr 0.9fr; } }
-.duo { display: grid; gap: 2.5rem; margin-top: 2rem; }
-@media (min-width: 52rem) { .duo { grid-template-columns: 1fr 1fr; } }
-.duo > div { display: grid; justify-items: center; text-align: center; gap: 0.3rem; }
-.duo .phone { margin-bottom: 1.2rem; }
+.trio { display: grid; gap: 2.5rem; margin-top: 2rem; }
+@media (min-width: 48rem) { .trio { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; } }
+.trio__item { margin: 0; display: grid; justify-items: center; align-content: start; gap: 1rem; text-align: center; }
+.trio__item .phone { width: min(15rem, 100%, calc(70svh * 9 / 19.5)); }
+.trio__item figcaption { font: 600 1.05rem/1.4 var(--display); }
+.trio__after { max-width: 42rem; margin: 2.5rem 0 0; color: var(--muted); }
+.aside { margin: 2rem 0 0.4rem; }
 .tag { font: 600 0.7rem/1 var(--body); letter-spacing: 0.15em; padding: 0.25rem 0.5rem; border: 1px solid var(--violet); border-radius: 999px; color: var(--violet); vertical-align: middle; }
 
 .phone { position: relative; margin: 0 auto; width: min(17rem, 78%, calc(78svh * 9 / 19.5)); aspect-ratio: 9 / 19.5; border: 8px solid #101c28; border-radius: 2.4rem; overflow: hidden; background: #000; box-shadow: 0 0 0 1px var(--rim), 0 20px 60px rgba(0, 0, 0, 0.55), var(--glow); }
@@ -188,8 +192,14 @@ html.js .sign__english { display: none; }
 .clip img[hidden] { display: none; }
 .writer__input { text-transform: uppercase; }
 
-.phones { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; justify-items: center; }
+.phones { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: end; justify-items: center; }
+.device { display: grid; justify-items: center; gap: 0.7rem; width: 100%; }
+.device__label { margin: 0; font: 600 0.8rem/1 var(--body); letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); }
 .phones .phone { width: min(15rem, 100%, calc(70svh * 9 / 19.5)); }
+@media (max-width: 29.99rem) { .phones { grid-template-columns: 1fr; gap: 2rem; } }
+/* The Android frame: squarer corners and a punch-hole camera over the clip's own status bar. */
+.phone--android, .phones .phone--android { aspect-ratio: 9 / 20; border-radius: 1.5rem; }
+.phone--android::after { content: ""; position: absolute; z-index: 1; top: 0.45rem; left: 50%; width: 0.6rem; height: 0.6rem; translate: -50% 0; border-radius: 50%; background: #05080c; box-shadow: 0 0 0 1px #1b2a38; }
 
 /* Without JavaScript the name box cannot work, so it is left out. */
 html.no-js [data-writer] { display: none; }

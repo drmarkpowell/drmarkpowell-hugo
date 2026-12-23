@@ -11,7 +11,10 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SECTIONS = ["hero", "app", "how", "alphabets", "write", "library", "privacy", "plus", "faq", "get"]
+SECTIONS = ["hero", "app", "how", "translate", "alphabets", "write", "library", "memories", "privacy", "plus", "faq", "get"]
+# The keyboard is described in words: it has no clip yet.
+CLIPS = ["android-scan", "photo-scan", "translate", "alphabet-menu", "compose-typing", "library-scene",
+         "memories-map", "memories-show", "memories-keep"]
 BANNED = [
     "Star Wars", "Marvel", "Disney", "Lucasfilm", "Kree", "Wakanda", "Wakandan", "Krakoa", "Krakoan",
     "X-Men", "Cerebro", "Xavier", "Mutant", "Indiana Jones", "Forbidden Eye", "Xandar", "Xandarian",
@@ -94,12 +97,21 @@ def png_or_jpeg_size(path: Path) -> tuple[int, int] | None:
     return None
 
 
+def beta_links() -> dict[str, str]:
+    """The TestFlight and Play beta addresses in data/owl.yaml (empty when not set)."""
+    data = (ROOT / "data/owl.yaml").read_text(encoding="utf-8")
+    return {key: (re.search(rf'^\s+{key}: *"([^"]*)"', data, re.M) or [None, ""])[1] for key in ("testflight", "play_beta")}
+
+
 def check_media(out: Path, html: str, label: str) -> None:
     """Every clip and poster the page names exists; videos stay under 1.5 MB; the social card is right."""
     for attr in ("data-webm", "data-mp4", "data-poster"):
         for ref in re.findall(rf'{attr}="?(/[^"\s>]+)', html):
             check((out / ref.lstrip("/")).exists(), f"{label}: {attr} file missing: {ref}")
-    for clip in re.findall(r'data-clip="?([a-z-]+)', html):
+    named = re.findall(r'data-clip="?([a-z-]+)', html)
+    for clip in CLIPS:
+        check(clip in named, f"{label}: no {clip} clip on the page")
+    for clip in named:
         for ext in ("webm", "mp4"):
             f = out / f"images/owl/clips/{clip}.{ext}"
             check(f.exists(), f"{label}: clip file missing: {f.name}")
@@ -146,7 +158,11 @@ def main() -> int:
         check_quality(out, html, "beta")
         check_media(out, html, "beta")
         check("Join the iPhone beta" in html, "beta: join button missing")
-        check(f"mailto:{SUPPORT}?subject=OWL%20beta" in html, "beta: mailto fallback missing")
+        for name, url in beta_links().items():
+            if url:
+                check(url in html, f"beta: {name} link missing")
+            else:
+                check(f"mailto:{SUPPORT}?subject=OWL%20beta" in html, f"beta: mailto fallback for {name} missing")
         check("Download on the App Store" not in html, "beta: store badge shown in beta mode")
 
         launch = Path(tmp) / "launch"

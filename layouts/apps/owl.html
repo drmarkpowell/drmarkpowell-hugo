@@ -40,8 +40,10 @@
     <a class="bar__mark" href="#top"><img src="/images/owl/xeno.svg" alt="" width="28" height="26"><span>OWL</span></a>
     <nav class="bar__nav" aria-label="Sections">
       <a href="#how">How it works</a>
+      <a href="#translate">Translate</a>
       <a href="#alphabets">Alphabets</a>
       <a href="#write">Write</a>
+      <a href="#memories">Memories</a>
       <a href="#privacy">Privacy</a>
       <a href="#plus">OWL+</a>
       <a href="#faq">FAQ</a>
@@ -50,8 +52,10 @@
       <summary>Menu</summary>
       <nav aria-label="Sections (menu)">
         <a href="#how">How it works</a>
+        <a href="#translate">Translate</a>
         <a href="#alphabets">Alphabets</a>
         <a href="#write">Write</a>
+        <a href="#memories">Memories</a>
         <a href="#privacy">Privacy</a>
         <a href="#plus">OWL+</a>
         <a href="#faq">FAQ</a>
@@ -87,12 +91,18 @@
           <p class="lede">Aim your camera at a sign in an alien alphabet. Glass tiles light up over each letter and the English appears, live, on the sign itself.</p>
         </div>
         <div class="phones">
-          <figure class="clip phone" data-clip="scan-reveal" data-poster="/images/owl/posters/scan-reveal.jpg">
-          <img src="/images/owl/posters/scan-reveal.jpg" alt="OWL's live camera over a sign, with glass tiles showing the English reading" width="360" height="780" loading="lazy">
-        </figure>
-          <figure class="clip phone" data-clip="photo-scan" data-poster="/images/owl/posters/photo-scan.jpg">
-          <img src="/images/owl/posters/photo-scan.jpg" alt="OWL reading a photo of a sign, with the English shown on each letter" width="360" height="780" loading="lazy">
-        </figure>
+          <div class="device">
+            <figure class="clip phone phone--android" data-clip="android-scan" data-poster="/images/owl/posters/android-scan.jpg">
+              <img src="/images/owl/posters/android-scan.jpg" alt="OWL on an Android phone reading a sign: glass tiles light up on each letter and show the English" width="360" height="800" loading="lazy">
+            </figure>
+            <p class="device__label">Android</p>
+          </div>
+          <div class="device">
+            <figure class="clip phone" data-clip="photo-scan" data-poster="/images/owl/posters/photo-scan.jpg">
+              <img src="/images/owl/posters/photo-scan.jpg" alt="OWL on an iPhone reading a photo of a sign, with the English shown on each letter" width="360" height="780" loading="lazy">
+            </figure>
+            <p class="device__label">iPhone</p>
+          </div>
         </div>
       </div>
     </section>
@@ -104,6 +114,18 @@
         <li class="glass reveal-on-scroll"><span class="steps__n">2</span><h3>Read</h3><p>Every letter lights up and turns into English, in real time, with a zoom for far-away signs.</p></li>
         <li class="glass reveal-on-scroll"><span class="steps__n">3</span><h3>Share</h3><p>Save the scan, write your own message in alien, and send it to a friend.</p></li>
       </ol>
+    </section>
+    <section id="translate" class="section">
+      <div class="split reveal-on-scroll">
+        <div>
+          <p class="eyebrow">Translate</p>
+          <h2>Not reading in English?</h2>
+          <p class="lede">OWL turns alien letters into English, then can translate the English into your language, right on your phone.</p>
+        </div>
+        <figure class="clip phone" data-clip="translate" data-poster="/images/owl/posters/translate.jpg">
+          <img src="/images/owl/posters/translate.jpg" alt="OWL showing a sign's English reading, then the same words translated into Spanish" width="360" height="780" loading="lazy">
+        </figure>
+      </div>
     </section>
     <section id="alphabets" class="section">
       <div class="split reveal-on-scroll">
@@ -139,6 +161,8 @@
             <p class="writer__out" data-writer-out aria-hidden="true"></p>
             <p class="sr-only" aria-live="polite" data-writer-label></p>
           </div>
+          <h3 class="aside">OWL keyboard</h3>
+          <p>Tap alien letters to type in other apps. What arrives is ordinary text your friends can read.</p>
         </div>
         <figure class="clip phone" data-clip="compose-typing" data-poster="/images/owl/posters/compose-typing.jpg">
           <img src="/images/owl/posters/compose-typing.jpg" alt="OWL's Compose screen with alien text typed over a coloured background" width="360" height="780" loading="lazy">
@@ -146,24 +170,42 @@
       </div>
     </section>
     <section id="library" class="section">
-      <p class="eyebrow">More inside</p>
-      <h2 class="reveal-on-scroll">Learn it. Keep it.</h2>
-      <div class="duo">
-        <div class="reveal-on-scroll">
-          <figure class="clip phone" data-clip="library-scene" data-poster="/images/owl/posters/library-scene.jpg">
+      <div class="split reveal-on-scroll">
+        <div>
+          <p class="eyebrow">Library</p>
+          <h2>Learn every letter.</h2>
+          <p class="lede">One moving scene for each alphabet, with its glyph chart and origin story.</p>
+        </div>
+        <figure class="clip phone" data-clip="library-scene" data-poster="/images/owl/posters/library-scene.jpg">
           <img src="/images/owl/posters/library-scene.jpg" alt="A moving scene card in OWL's Library" width="360" height="780" loading="lazy">
         </figure>
-          <h3>Library</h3>
-          <p>One moving scene for each alphabet, with its glyph chart and origin story.</p>
-        </div>
-        <div class="reveal-on-scroll">
-          <figure class="clip phone" data-clip="memories-day" data-poster="/images/owl/posters/memories-day.jpg">
-          <img src="/images/owl/posters/memories-day.jpg" alt="A day of kept scans in OWL's Memories" width="360" height="780" loading="lazy">
-        </figure>
-          <h3>Memories <span class="tag">OWL+</span></h3>
-          <p>Keep the scans you love by day, with a note and the place. On iPhone and iPad they sync through your own iCloud; on Android they stay on your phone.</p>
-        </div>
       </div>
+    </section>
+    <section id="memories" class="section">
+      <p class="eyebrow">Memories · OWL+</p>
+      <h2 class="reveal-on-scroll">Your trip, kept.</h2>
+      <p class="lede reveal-on-scroll">Keep the signs you decode. Memories gathers them by day and by trip, pins them on a satellite map, and lets you add notes and favorites.</p>
+      <div class="trio">
+        <figure class="trio__item reveal-on-scroll">
+          <figure class="clip phone" data-clip="memories-map" data-poster="/images/owl/posters/memories-map.jpg">
+            <img src="/images/owl/posters/memories-map.jpg" alt="A day of kept scans in OWL's Memories, on a satellite map that zooms in" width="360" height="780" loading="lazy">
+          </figure>
+          <figcaption>Every find on the map.</figcaption>
+        </figure>
+        <figure class="trio__item reveal-on-scroll">
+          <figure class="clip phone" data-clip="memories-show" data-poster="/images/owl/posters/memories-show.jpg">
+            <img src="/images/owl/posters/memories-show.jpg" alt="A trip's signs shown one at a time, full screen" width="360" height="780" loading="lazy">
+          </figure>
+          <figcaption>Show it off, full screen.</figcaption>
+        </figure>
+        <figure class="trio__item reveal-on-scroll">
+          <figure class="clip phone" data-clip="memories-keep" data-poster="/images/owl/posters/memories-keep.jpg">
+            <img src="/images/owl/posters/memories-keep.jpg" alt="A kept scan being starred and given a note" width="360" height="780" loading="lazy">
+          </figure>
+          <figcaption>Star it. Add a note.</figcaption>
+        </figure>
+      </div>
+      <p class="trio__after reveal-on-scroll">Share a day when you get home. On iPhone and iPad, memories sync through your own iCloud; on Android they stay on your phone. If OWL+ ends, what you kept is still yours to view and export.</p>
     </section>
     <section id="privacy" class="section">
       <div class="privacy glass reveal-on-scroll">
@@ -172,7 +214,7 @@
         <ul class="facts">
           <li><strong>It reads on your device.</strong> OWL does not upload your camera view, your photos or what it reads.</li>
           <li><strong>No ads, no accounts.</strong> Nothing about you is sold.</li>
-          <li><strong>A few things use the internet</strong>, and the policy names every one: the key that unlocks the model, purchases, and optional Memories features.</li>
+          <li><strong>A few things use the internet</strong>, and the policy names every one: the key that unlocks the model, purchases, translation languages on Android, and optional Memories features.</li>
         </ul>
         <p><a href="/apps/owl/privacy">Read the Privacy Policy</a> &middot; <a href="/apps/owl/terms">Terms of Use</a></p>
       </div>
@@ -192,7 +234,7 @@
         <div class="glass reveal-on-scroll">
           <h3>OWL+</h3>
           <ul>
-            <li>Memories: keep scans by day, with notes and places</li>
+            <li>Memories: trips, maps, notes, favorites and full-screen show-it</li>
             <li>iCloud sync on iPhone and iPad (Android keeps memories on the phone)</li>
             <li>No OWL mark on what you share</li>
           </ul>
