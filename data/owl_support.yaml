@@ -1,4 +1,4 @@
-# Copy for the OWL support page (layouts/apps/owl-support.html). Every answer was checked against the apps (2026-12-18).
+# Copy for the OWL support page (layouts/apps/owl-support.html). Every answer was checked against the apps (2026-12-23).
 reply_time: "two business days"
 needs:
   - "Your phone or tablet model"
@@ -15,13 +15,13 @@ groups:
       - q: "The scanner won't load, or the pill says “Scanner unavailable”."
         a: "OWL keeps its reading model locked and unlocks it with a key it fetches over the internet. It needs a connection the first time you open it, and from time to time after that. Connect to Wi-Fi or mobile data, then tap the pill at the top and choose Try Again. If it still fails, close OWL completely and open it again."
       - q: "OWL doesn't see my sign, or reads it wrong."
-        a: "Try these, in order. Make sure the sign is lit and the camera is steady for a second or two. Move closer, or use the zoom control, until the letters are clearly visible. Open the Alphabet menu (the pill at the top) and pick the alphabet yourself instead of Autodetect. For a photo, use More, then Choose Photo. OWL reads clear printed letters best. Stylized, very small, curved or glare-covered text is harder."
+        a: "Try these, in order. Make sure the sign is lit and the camera is steady for a second or two. Move closer, or use the zoom control, until the letters are clearly visible. Open the Alphabet menu (the pill at the top) and pick the alphabet yourself instead of Autodetect. For a saved picture, use the photo button on the camera screen. OWL reads clear printed letters best. Stylized, very small, curved or glare-covered text is harder."
       - q: "OWL read my sign wrong. Can I send it to you?"
         a: "Yes, please. Email a photo of the sign and tell us which alphabet it is. OWL never uploads anything on its own, so an email is the only way we see it. It helps make the next version better."
       - q: "Which alphabets does OWL read?"
         a: "Seven: Aurebesh, Celestial, Droid, Ancestral, Cosmic, Helix and Relic. If there is one you want, tell us."
       - q: "The camera is blocked or black."
-        a: "On iPhone or iPad, open Settings, then OWL, and turn on Camera. On Android, open Settings, then Apps, OWL, Permissions, Camera. You can still scan a photo from your library without the camera."
+        a: "On iPhone or iPad, open Settings, then Apps, OWL, and turn on Camera. On Android, open Settings, then Apps, OWL, Permissions, Camera. You can still scan a photo from your library without the camera."
   - title: "OWL+ and purchases"
     items:
       - q: "How do I restore a purchase?"
@@ -37,9 +37,9 @@ groups:
   - title: "Your photos and data"
     items:
       - q: "Does OWL upload my photos or what I scan?"
-        a: "No. Reading happens on your device. OWL has no accounts and no ads. A picture leaves your phone only when you choose to share or save it, and it carries a small OWL mark unless you have OWL+."
+        a: "No. Reading happens on your device. OWL has no accounts and no ads. A picture leaves your phone only when you choose to share or save it, or when Memories on iPhone and iPad sync through your own iCloud. A picture you share or save carries a small OWL mark unless you have OWL+."
       - q: "How do I delete my data?"
-        a: "OWL keeps no account and nothing about you on a server. Today's captures are cleared automatically after the day ends, unless you keep them. To remove something you kept, open Memories and delete the scan, the moment or the whole day. Deleting OWL from your device removes everything it stored there. On iPhone and iPad, Memories sync through your own iCloud, and deleting in OWL removes the iCloud copy too."
+        a: "OWL keeps no account and nothing about you on a server. Today's captures are cleared automatically after the day ends, unless you keep them. To remove something you kept, open Memories and delete the scan, the moment or the whole day. Deleting OWL from your device removes what it kept inside the app. Pictures you saved to your photo library stay, and an iPhone or iPad keeps the key that unlocks the reading model. On iPhone and iPad, Memories sync through your own iCloud, and deleting in OWL removes the iCloud copy too."
       - q: "Why is there a small OWL mark on my pictures?"
         a: "Pictures you save or share from the free version carry a small OWL mark with a code that opens the OWL page, so friends can find the app. OWL+ removes it, and in Settings you can choose to keep it."
       - q: "Where can I read the privacy policy?"
