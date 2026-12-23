@@ -5,17 +5,19 @@
 
 These terms apply to OWL for Android, an app by Mark Powell ("I", "me"). By using OWL, you agree to them. If you do not agree, do not use the app.
 
+These terms are for the Android app only. OWL for iPhone and iPad links to [Apple's standard terms of use (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) instead.
+
 ## What OWL does
 
-OWL uses your phone's camera, or a picture you choose, to find and read fictional alphabets.
+OWL uses your phone's camera, or a picture you choose, to find and read fictional alphabets. It can also translate what it reads, write text in those alphabets on pictures, and give you a keyboard that shows them. With OWL+, it can keep your scans as memories.
 
-OWL can read a sign wrongly or miss it. Do not rely on it for safety, directions or any other important decision.
+OWL can read a sign wrongly or miss it, and translations are automatic and can be wrong. Do not rely on it for safety, directions or any other important decision.
 
 OWL is an independent app. It is not affiliated with or endorsed by any entertainment franchise.
 
-## Your licence
+## Your license
 
-You may use OWL on devices that you own or control, for your own non-commercial or personal use. You may share the pictures that you make with it. You may not sell the app, copy it for others, or take it apart, except where the law allows this. Open-source parts of OWL have their own licences, which are listed in the app under Settings.
+You may use OWL on devices that you own or control, for your own non-commercial or personal use. You may share the pictures that you make with it. You may not sell the app, copy it for others, or take it apart, except where the law allows this. Open-source parts of OWL have their own licenses, which are listed in the app under Settings.
 
 ## Using the camera
 
@@ -39,7 +41,7 @@ There are three plans:
 
 You pay through Google Play, which shows the price before you buy. Google Play handles your payment, so [Google Play's terms](https://play.google.com/about/play-terms/) also apply. I do not receive your card details.
 
-### Renewal and cancelling
+### Renewal and canceling
 
 The Annual plan renews automatically at the price shown by Google Play. To cancel, open [your subscriptions in Google Play](https://play.google.com/store/account/subscriptions). Cancel before the renewal date to avoid the next charge. OWL+ stays active until the end of the period that you paid for. Removing the app does not cancel your subscription.
 
@@ -55,7 +57,7 @@ Your purchase belongs to your Google account. On a new phone, or after reinstall
 
 ### When OWL+ ends
 
-Your memories stay on your phone. You can still view, share, export, import and delete them. You cannot add new ones, and pictures that you share carry the OWL watermark again.
+Your memories stay on your phone. You can still view, share, export, import and delete them. You cannot add new ones or change their notes, and pictures that you share carry the OWL watermark again.
 
 ## Your pictures and memories
 
@@ -87,4 +89,4 @@ Email [xeno@decodewithowl.com](mailto:xeno@decodewithowl.com).
 
 ---
 
-Last updated: December 10, 2026
+Last updated: December 23, 2026
