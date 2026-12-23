@@ -29,7 +29,7 @@ faq:
   - q: "Does it work offline?"
     a: "Reading a sign happens on your phone and needs no connection. OWL does go online the first time you open it, and now and then after that, to fetch the key that unlocks its model."
   - q: "What about my photos?"
-    a: "OWL reads them on your phone. It does not upload your camera view, your photos or what it reads, and it has no ads and no accounts. A picture leaves your phone only when you save or share it."
+    a: "OWL reads them on your phone. It does not upload your camera view, your photos or what it reads, and it has no ads and no accounts. A picture leaves your phone only when you save or share it, or when Memories on iPhone and iPad sync through your own iCloud."
   - q: "Is there an Android version?"
     a: "Yes. OWL is made for iPhone and iPad and for Android. The Get OWL section below has the links."
   - q: "Why is there a small OWL mark on shared pictures?"
