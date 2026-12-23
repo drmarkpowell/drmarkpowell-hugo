@@ -10,6 +10,7 @@ This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by M
 
 - OWL reads signs on your device. It does not upload your camera view, your photos or what it reads to me.
 - OWL has no ads and no accounts, and I do not sell your information.
+- The OWL keyboard does not record or send what you type.
 - Translation on iPhone and iPad happens on your device, with Apple's translation.
 - Translation on Android happens on your phone. Google's translation software sends Google diagnostic information about its use, but not the text that it translates.
 - OWL does use the internet for some things. It asks my server for the key that unlocks its model, it downloads translation languages, it uses RevenueCat for purchases, and Memories can use your location, a map service and, on iPhone and iPad, iCloud.
@@ -22,11 +23,17 @@ This policy covers OWL for Android and OWL for iPhone and iPad. OWL is made by M
 
 **Today's captures.** When you capture a scan, OWL stores the picture, including copies without the glyphs drawn on it, and what it read. These stay on your device and are not backed up. OWL's day ends at 4 AM. OWL removes the previous day's captures the next time it runs after that.
 
-**Saving and sharing.** A picture leaves OWL only when you save or share it. Saved and shared pictures do not carry your location. Pictures from the free version carry an OWL watermark with a link to the OWL web page. On iPhone and iPad, OWL asks for permission to add pictures to your photo library.
+**Saving and sharing.** A picture leaves OWL only when you save or share it. Saved and shared pictures do not carry location data. When you share a whole day from Memories, OWL also shares text: the date, the trip and place names, your day story, and each scan's time, reading and note. Pictures from the free version carry an OWL watermark with a QR code that links to the OWL web page. On iPhone and iPad, OWL asks for permission to add pictures to your photo library.
+
+**Copying.** OWL puts text on the clipboard only when you ask it to copy.
+
+## Keyboard
+
+OWL includes an optional keyboard that shows alien letters and types English. You turn it on in your device's settings. It does not record or send what you type. On iPhone and iPad, it does not ask for Full Access.
 
 ## Translation (iPhone and iPad)
 
-OWL for iPhone and iPad can translate what it reads into another language. It uses Apple's translation software, which translates on your device. The text, your pictures and your scans are not sent to me to be translated. Before the first use of a language, OWL asks, and your device then downloads that language from Apple. [Apple's privacy policy](https://www.apple.com/legal/privacy/) applies to that download.
+OWL for iPhone and iPad can translate what it reads into another language. It uses Apple's translation software, which translates on your device. The text, your pictures and your scans are not sent to me to be translated. Before the first use of a language, OWL asks, and your device then downloads that language from Apple. You can set translation to Off in OWL's Settings. iOS and iPadOS manage the downloaded languages. [Apple's privacy policy](https://www.apple.com/legal/privacy/) applies to that download.
 
 ## Translation (Android)
 
@@ -40,6 +47,8 @@ The ML Kit software sends Google information for diagnostics and usage analytics
 
 Memories keeps the scans that you choose to keep. It holds their pictures, what OWL read, the date and time, the place if you allowed location, your day names and notes, and photos that you add to a day. Adding to Memories needs OWL+.
 
+If a photo that you add to a day says where it was taken, OWL keeps that location with it and asks the system's place-name service to name it. This comes from the photo itself, so it can happen even if you have not allowed OWL to use your location.
+
 I cannot see your memories. They are not stored on my server.
 
 - **Android:** memories are stored on your phone. They are not included in Google's cloud backup. On Android 12 and later, a phone-to-phone transfer to a new phone can copy them.
@@ -51,10 +60,12 @@ I cannot see your memories. They are not stored on my server.
 
 OWL can record where a scan was made. This is optional, and OWL works without it.
 
-- OWL asks before it uses your location. You can allow precise or approximate location.
+- OWL asks before it uses your location. You can allow precise or approximate location. On iPhone and iPad, OWL records a scan's place only when the reading is accurate to within about 500 meters, so if Precise Location is off, it usually records none.
 - OWL reads your location only while you use the app, when you capture a scan or keep a recent one. It never reads it in the background.
 - To name the place, OWL sends the coordinates to the system's place-name service: Google on Android, Apple on iPhone and iPad.
+- To title a trip with its cities, OWL sends the coordinates of some of its scans to the same service when the trip is shown.
 - To show a day's map, the map service receives the area and the places shown: Google Maps on Android, Apple Maps on iPhone and iPad.
+- On Android, if you tap the map of a place, OWL opens it in your maps app and gives that app the coordinates and place name.
 - The coordinates and place name are stored with the scan on your device. They are also in your Android export files, and in your iCloud database on iPhone and iPad.
 
 You can turn location off in your device's settings. That does not remove places that are already stored. To remove one, delete the scan or the item that has it.
@@ -105,10 +116,26 @@ OWL connects to my server and to RevenueCat with HTTPS. On your device, your OWL
 - **Memories:** until you delete them. Removing the app or clearing its data deletes the copy on that device. On iPhone and iPad, the iCloud copy stays until you delete the memories in OWL or delete OWL's data in your iCloud settings.
 - **Files you exported, saved or shared:** until you delete them. I cannot delete copies that you gave to others.
 - **Key server:** the Android request count for up to two days. The iPhone and iPad attestation records are kept until I delete them.
-- **Translation:** downloaded languages stay on your phone until you delete them or remove OWL. Google keeps the diagnostic information under its own policy.
+- **Translation:** on Android, downloaded languages stay on your device until you delete them or remove OWL, and Google keeps the diagnostic information under its own policy. On iPhone and iPad, downloaded languages belong to the system and can stay after you remove OWL.
 - **Purchase records:** kept by RevenueCat, Apple and Google. Email me to ask me to delete your RevenueCat record. Include the order number from your receipt so that I can find it. Apple and Google keep their own records under their own policies.
 
-Removing OWL does not cancel a subscription. Cancel it in Google Play or in your Apple account settings.
+Removing OWL does not cancel a subscription. Cancel it in Google Play or in your Apple Account settings.
+
+## Delete your data
+
+This section is how to ask for your data to be deleted from OWL (OWL: Other-Worldly Languages), made by Mark Powell. OWL has no accounts.
+
+**On your device.** Delete scans, moments or days in Memories, or remove OWL or clear its data. Delete exported, saved and shared files where you put them. On iPhone and iPad, also delete the iCloud copy as described above.
+
+**Purchase record (RevenueCat).**
+
+1. Email [xeno@decodewithowl.com](mailto:xeno@decodewithowl.com?subject=OWL%20data%20deletion) with the subject "OWL data deletion".
+2. Include the order number from your Google Play or Apple receipt, so that I can find your record.
+3. I delete your RevenueCat record and reply to tell you.
+
+The record is linked to a random ID, not to your name or email address, so without an order number I may not be able to find it.
+
+**What is kept.** Google, Apple and RevenueCat may keep records that the law or their own policies require. The key server's Android request counts delete themselves within two days.
 
 ## Your rights
 
@@ -132,7 +159,7 @@ Email [xeno@decodewithowl.com](mailto:xeno@decodewithowl.com).
 
 ---
 
-- December 23, 2026: added translation on iPhone and iPad.
+- December 23, 2026: added translation on iPhone and iPad, the OWL keyboard, sharing a day, copying text, places from added photos and for trip titles, how to ask to delete your data, opening a place in a maps app, and the accuracy needed to record a place on iPhone and iPad.
 - December 22, 2026: added translation on Android and the information that Google's translation software sends to Google.
 - December 18, 2026: replaced the trademark notice in Affiliation with a general statement of independence.
 - December 14, 2026: added a trademark notice to Affiliation.
