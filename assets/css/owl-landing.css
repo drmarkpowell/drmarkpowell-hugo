@@ -96,7 +96,7 @@ html.reduced .hero__cue svg { animation: none; }
 .cta { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; align-items: center; }
 .cta__badge img { height: 3rem; width: auto; }
 
-.sign { min-height: calc(1.45em + 2.2rem); position: relative; overflow: hidden; display: flex; flex-wrap: wrap; gap: 0.5em 1.1em; justify-content: center; padding: 1.1rem 1rem; font-size: clamp(1.15rem, 5.6vw, 3.2rem); max-width: 100%; transition: opacity 0.6s; }
+.sign { width: 100%; min-height: calc(1.45em + 2.2rem); position: relative; overflow: hidden; display: flex; flex-wrap: wrap; gap: 0.5em 1.1em; justify-content: center; align-content: center; padding: 1.1rem 1rem; font-size: clamp(1.15rem, 5.6vw, 3.2rem); max-width: 100%; transition: opacity 0.6s; }
 .sign.is-leaving { opacity: 0; }
 .sign__english { font: 700 1em/1.2 var(--display); letter-spacing: 0.06em; color: var(--text); }
 html.js .sign__english { display: none; }

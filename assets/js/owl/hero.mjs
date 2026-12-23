@@ -35,10 +35,9 @@ export function startHero(root, { reduced, alphabets }) {
   };
 
   /** Builds the tiles for one alphabet and returns them in reading order. */
-  const build = (alphabet) => {
-    sign.replaceChildren();
-    sign.style.setProperty('--glyph-font', `"${alphabet.fontFamily}", monospace`);
-    pill.textContent = alphabet.name;
+  const build = (alphabet, target = sign) => {
+    target.replaceChildren();
+    target.style.setProperty('--glyph-font', `"${alphabet.fontFamily}", monospace`);
     const tiles = [];
     for (const word of alphabet.phrase.split(' ')) {
       const wordEl = document.createElement('span');
@@ -63,19 +62,38 @@ export function startHero(root, { reduced, alphabets }) {
         wordEl.append(tile);
         tiles.push(tile);
       }
-      sign.append(wordEl);
+      target.append(wordEl);
     }
     return tiles;
   };
 
+  /**
+   * Holds the sign at the height of the tallest phrase for its current width, so a phrase that wraps onto more lines
+   * does not move the page under it. Measured on a hidden copy, so the sign on screen is left alone.
+   */
+  const reserve = () => {
+    const probe = sign.cloneNode(false);
+    probe.removeAttribute('data-hero-sign');
+    probe.style.cssText = `position: absolute; visibility: hidden; top: 0; left: 0; width: ${sign.offsetWidth}px;`;
+    sign.parentElement.append(probe);
+    const heights = alphabets.map((alphabet) => {
+      build(alphabet, probe);
+      return probe.offsetHeight;
+    });
+    probe.remove();
+    sign.style.height = `${Math.max(...heights)}px`;
+  };
+
   const showFinished = (alphabet) => {
     sign.classList.remove('is-scanning', 'is-leaving');
+    pill.textContent = alphabet.name;
     build(alphabet).forEach((t) => t.classList.add('is-read'));
   };
 
   const play = () => {
     if (stopped || isReduced) return;
     const alphabet = alphabets[current];
+    pill.textContent = alphabet.name;
     const tiles = build(alphabet);
     sign.classList.remove('is-leaving');
     sign.style.setProperty('--sweep', `${SWEEP_MS}ms`);
@@ -100,6 +118,17 @@ export function startHero(root, { reduced, alphabets }) {
     else play();
   };
   settle();
+
+  // Line breaks change with the width, and the glyph fonts may arrive after the first measurement.
+  reserve();
+  let width = sign.offsetWidth;
+  window.addEventListener('resize', () => {
+    if (sign.offsetWidth === width) return;
+    width = sign.offsetWidth;
+    reserve();
+  });
+  document.fonts?.ready.then(reserve);
+  document.fonts?.addEventListener?.('loadingdone', reserve);
 
   return {
     stop() {
